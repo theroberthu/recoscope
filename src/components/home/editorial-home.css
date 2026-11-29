@@ -280,7 +280,7 @@ body:has(.research-home) .nav-mobile { background: #f2eee6; border-color: #cdc4b
 .journey-visual .home-intro-trailer { max-width: none; margin: 0; }
 .journey-visual .home-intro-card { display: block; padding: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--surface); }
 .journey-visual .home-intro-thumbnail { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 0; }
-.journey-visual .home-intro-thumbnail > span { width: 58px; height: 58px; border: 2px solid #faf7f1; background: var(--ink); font-size: 22px; box-shadow: none; }
+.journey-visual .home-intro-thumbnail > span { inset: auto 16px 16px auto; margin: 0; width: 58px; height: 58px; border: 2px solid var(--surface); background: var(--brand); font-size: 22px; box-shadow: none; }
 .journey-visual .home-intro-copy { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 16px 18px; }
 .journey-visual .home-intro-copy strong { font-size: 16px; }
 .journey-visual .home-intro-copy > span { margin: 0; font-size: 13px; }
@@ -300,7 +300,7 @@ body:has(.research-home) .nav-mobile { background: #f2eee6; border-color: #cdc4b
  .journey-opening { padding-block: 27px 32px; gap: 28px; }
  .journey-deck { font-size: 18px; }
  .journey-visual .home-intro-copy { padding: 13px 14px; flex-wrap: wrap; gap: 3px 12px; }
- .journey-visual .home-intro-thumbnail > span { width: 50px; height: 50px; font-size: 18px; }
+ .journey-visual .home-intro-thumbnail > span { right: 12px; bottom: 12px; width: 50px; height: 50px; font-size: 18px; }
  .journey-visual-caption { font-size: 12px; margin-top: 10px; }
  .journey-delivery { padding-block: 28px; }
  .journey-delivery .audit-deliverables { grid-template-columns: minmax(0, 1fr); gap: 2px; margin-top: 18px; }
