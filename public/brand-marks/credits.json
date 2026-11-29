@@ -2,6 +2,13 @@
   "purpose": "Identify brands named in public AI benchmark snapshots, without implying partnership or endorsement.",
   "assets": [
     {
+      "file": "soundcore.svg",
+      "source_page": "https://www.soundcore.com/",
+      "image_url": "https://cdn.shopify.com/s/files/1/0512/8568/8505/files/logo.svg?v=1660703519",
+      "retrieved_on": "2026-11-23",
+      "method": "Official Soundcore wordmark from the brand site configuration."
+    },
+    {
       "file": "roborock.svg",
       "source_page": "https://us.roborock.com",
       "retrieved_on": "2026-10-28",
