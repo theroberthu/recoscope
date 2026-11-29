@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { YOUTUBE_TRAILER_URL } from "@/lib/social-links";
 
-const MEDIA = "/videos/recoscope-intro-2026-11-14";
+const MEDIA = "/videos/recoscope-homepage-intro-2026-11-29";
 
 export function IntroTrailer() {
   const player = useRef<HTMLVideoElement>(null);
@@ -12,7 +12,7 @@ export function IntroTrailer() {
   const completed = useRef(false);
   const [expanded, setExpanded] = useState(false);
   const [error, setError] = useState(false);
-  const params = { video_id: "recoscope-channel-intro-2026-11-14", source: "homepage-intro" };
+  const params = { video_id: "recoscope-homepage-intro-2026-11-29", source: "homepage-intro" };
 
   return (
     <div className="home-intro-trailer">
@@ -36,7 +36,7 @@ export function IntroTrailer() {
       <div id="home-intro-player" hidden={!expanded}>
         <video ref={player} src={`${MEDIA}/trailer.mp4`} poster={`${MEDIA}/poster.png`}
           width={1920} height={1080} controls playsInline preload="none"
-          aria-label="What is RecoScope? Channel intro by Robert Hu"
+          aria-label="What is RecoScope? Homepage intro by Robert Hu"
           onPlay={() => {
             setError(false);
             if (!started.current) { started.current = true; trackEvent("video_start", params); }
