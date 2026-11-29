@@ -2062,7 +2062,50 @@ export const robotVacuumsNovemberDExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer];
+export const electricShaversNovemberBExplainer = {
+  "id": "electric-shavers-2026-11-b-braun-four-first-places",
+  "approved": true,
+  "approvedSha256": "3f0c2484f20e90b28bc76cf7c96b7f2851f210bd0daa4aac26a99c6fcd5cc77c",
+  "category": "electric-shavers",
+  "runId": 209,
+  "period": "2026-11-B",
+  "collected": "2026-11-29",
+  "collectedLabel": "November 29, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Braun ranked first in all four comparisons.",
+  "duration": "39-second brief",
+  "src": "/tracker-media/electric-shavers/2026-11-b/electric-shavers-explainer.mp4",
+  "poster": "/tracker-media/electric-shavers/2026-11-b/explainer-poster.png",
+  "captions": "/tracker-media/electric-shavers/2026-11-b/explainer.en.vtt",
+  "summary": [
+    "Braun and Philips Norelco each appeared in all 12 usable answers. Braun ranked first in all four explicit brand comparisons. Philips Norelco ranked first in none. ChatGPT placed Philips Norelco second, and Claude, Gemini and Perplexity placed Panasonic second.",
+    "In the November 22 snapshot, Braun ranked first in three of four comparisons, and Claude ranked Panasonic first. The prompts were identical, but some collection settings differed. The excerpt shows ChatGPT’s top three ranked brands on November 29.",
+    "Braun, Philips Norelco and Panasonic each appeared in every under-$150 answer. The assistants highlighted different models. These captures do not verify price, availability, product quality or any clinical benefit.",
+    "To test your own brand, ask for a ranked comparison and then ask for picks under a realistic price ceiling. Record the brand, the exact model and why the assistant suggested it."
+  ],
+  "transcript": [
+    {
+      "text": "Last week, three of four assistants ranked Braun first. This time, all four did."
+    },
+    {
+      "text": "Here’s ChatGPT’s actual answer. It ranked Braun first, Philips Norelco second, and Panasonic third."
+    },
+    {
+      "text": "Across the whole benchmark, Braun and Philips Norelco both appeared in all twelve answers."
+    },
+    {
+      "text": "And all three brands showed up in every under-one-fifty answer, with different models recommended."
+    },
+    {
+      "text": "For your brand, try two versions of a shopper question. Ask for a ranked comparison, then ask for picks under a price ceiling. Write down the brand, the exact model, and why it was suggested."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
