@@ -2105,7 +2105,49 @@ export const electricShaversNovemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer];
+export const wirelessEarbudsNovemberDExplainer = {
+  "id": "wireless-earbuds-2026-11-d-price-ceiling",
+  "approved": true,
+  "approvedSha256": "db06f9357d3be4e1775f87bab2c6c034a7b9f642ecda1870ee537386ecebf22d",
+  "category": "wireless-earbuds",
+  "runId": 210,
+  "period": "2026-11-D",
+  "collected": "2026-11-29",
+  "collectedLabel": "November 29, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Three brands tied. What changed under $150?",
+  "duration": "41-second brief",
+  "src": "/tracker-media/wireless-earbuds/2026-11-d/wireless-earbuds-explainer.mp4",
+  "poster": "/tracker-media/wireless-earbuds/2026-11-d/explainer-poster.png",
+  "captions": "/tracker-media/wireless-earbuds/2026-11-d/explainer.en.vtt",
+  "summary": [
+    "Sony, Beats and Soundcore each appeared in 10 of 12 usable answers. Soundcore appeared in all four under-$150 answers. The captured answers do not verify prices, availability or product quality.",
+    "ChatGPT and Perplexity ranked Sony first. Gemini’s explicit ranking put Apple first with an iPhone qualification. Claude offered conditional picks without an overall rank.",
+    "For your own brand, ask the same shopper question with and without a realistic price ceiling. Record the exact product and why each assistant named it."
+  ],
+  "transcript": [
+    {
+      "text": "Would your brand still get picked under a hundred and fifty dollars?"
+    },
+    {
+      "text": "Sony, Beats, and Soundcore each appeared in ten of twelve earbud answers."
+    },
+    {
+      "text": "Ask the assistants to rank the brands, and that tie breaks. Sony took two first places. Gemini put Apple first for iPhone users. Claude gave conditional picks without an overall rank."
+    },
+    {
+      "text": "Add the price ceiling, and Soundcore appears in all four answers. That shows where it was mentioned. Check the actual price before treating the suggestion as a qualifying offer."
+    },
+    {
+      "text": "Try this with your own brand. Ask once without a budget, then add a price ceiling. Write down the product and the reason each assistant gives."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),

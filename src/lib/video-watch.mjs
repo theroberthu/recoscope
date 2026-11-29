@@ -5,6 +5,8 @@ export const WATCH_PAGES_UPDATED_AT = "2026-11-29";
 
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
+  // Verified first public deployment of the reviewed media.
+  "wireless-earbuds-2026-11-d-price-ceiling": ["2026-11-29T22:54:36.365Z", 40.7],
   // First public deployment of the reviewed media, verified in Vercel.
   "electric-shavers-2026-11-b-braun-four-first-places": ["2026-11-29T14:48:26.671Z", 38.567],
   // First public deployment of the approved media, using its verified READY timestamp.
