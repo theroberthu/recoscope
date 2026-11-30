@@ -2,8 +2,6 @@ import type { getCategoriesWithRuns, getLatestPublicSnapshot } from "@/lib/queri
 import { homeFeatureEvidence } from "@/lib/home-feature-evidence.mjs";
 import { formatSnapshotDate } from "@/lib/discovery.mjs";
 import { homeBrandLeaders } from "@/lib/home-brand-leaders.mjs";
-import { snapshotVideo } from "@/lib/benchmark-video.mjs";
-import { watchPath } from "@/lib/video-watch.mjs";
 import marks from "@/lib/home-brand-marks.json";
 import { TrackedLink } from "@/components/TrackedLink";
 import { OrganizationSchema } from "@/components/seo/JsonLd";
@@ -21,17 +19,21 @@ type Props = {
 };
 
 function Feature({ snapshot }: { snapshot: Snapshot }) {
-  const video = snapshotVideo(snapshot.category.slug, snapshot.run);
   const href = `/tracker/${snapshot.category.slug}?period=${encodeURIComponent(snapshot.run.period_label)}`;
   const { brands, rankedComparisons } = homeFeatureEvidence(snapshot);
-  const seconds = video?.duration.match(/^\d+/)?.[0];
+  const [mostMentioned, otherBrand] = brands;
+  const differentLeaders = mostMentioned && otherBrand
+    && mostMentioned.mentionCount > otherBrand.mentionCount
+    && mostMentioned.firstPlaces !== null && otherBrand.firstPlaces !== null
+    && mostMentioned.firstPlaces < otherBrand.firstPlaces;
+  const title = differentLeaders ? "More mentions, fewer first-place picks." : "How brands show up in AI answers";
   return (
     <>
       <div className="home-proof-meta">
         <span>Public benchmark · {snapshot.category.name}</span>
         <time dateTime={snapshot.run.run_date}>{formatSnapshotDate(snapshot.run.run_date)}</time>
       </div>
-      <h2 id="feature-title">{video?.title ?? snapshot.finding}</h2>
+      <h2 id="feature-title">{title}</h2>
       {brands.length > 0 && (
         <table className="home-proof-table" aria-labelledby="feature-title" aria-describedby="home-proof-note">
           <thead>
@@ -49,7 +51,7 @@ function Feature({ snapshot }: { snapshot: Snapshot }) {
                     </span>
                   </th>
                   <td><strong>{brand.mentionCount}</strong><span>/{snapshot.coverage.eligible}</span></td>
-                  <td className={brand.firstPlaces ? "home-proof-first" : undefined}>
+                  <td className={differentLeaders && brand === otherBrand ? "home-proof-first" : undefined}>
                     {brand.firstPlaces === null
                       ? <><span aria-hidden="true">—</span><span className="sr-only">No recorded rank</span></>
                       : <><strong>{brand.firstPlaces}</strong><span>/{rankedComparisons}</span></>}
@@ -62,19 +64,12 @@ function Feature({ snapshot }: { snapshot: Snapshot }) {
       )}
       <p id="home-proof-note" className="home-proof-note">
         {rankedComparisons > 0
-          ? "Mentions count all usable answers. First places count only ranked comparisons."
+          ? `${snapshot.coverage.eligible} usable answers · ${rankedComparisons} ranked comparisons`
           : `${snapshot.coverage.eligible} usable answers. No overall first places were recorded.`}
       </p>
-      <div className="home-proof-actions">
-        <TrackedLink href={href} event="benchmark_category_open" source="homepage-featured-brief" element="home_feature_report" className="home-text-link">
-          Read this benchmark <span aria-hidden="true">→</span>
-        </TrackedLink>
-        {video && (
-          <TrackedLink href={watchPath(video)} event="benchmark_category_open" source="homepage-featured-brief" element="home_feature_video" className="home-watch-link">
-            <span aria-hidden="true">▶</span> Watch the {seconds ? `${seconds}-second ` : ""}brief
-          </TrackedLink>
-        )}
-      </div>
+      <TrackedLink href={href} event="benchmark_category_open" source="homepage-featured-brief" element="home_feature_report" className="home-text-link">
+        See the benchmark <span aria-hidden="true">→</span>
+      </TrackedLink>
     </>
   );
 }
@@ -92,18 +87,14 @@ export function EditorialHome({ categories, snapshot, today }: Props) {
         <div className="home-opening">
           <section data-journey-section="hero" className="home-offer" aria-labelledby="journey-heading">
             <p className="editorial-kicker">For consumer brands and ecommerce teams</p>
-            <h1 id="journey-heading">Does AI recommend your brand?</h1>
-            <p className="home-offer-deck">Find out where you appear in AI shopping answers, who gets picked first, and what to check on your product pages.</p>
+            <h1 id="journey-heading">See if AI recommends your brand.</h1>
+            <p className="home-offer-deck">Get a free report showing where your brand appears in AI shopping answers and which competitors get picked first.</p>
             <div className="home-offer-actions">
               <TrackedLink href="/audit?source=homepage" event="audit_cta_click" source="homepage" element="home_hero_audit" className="button-primary">
-                Get my free brand audit <span aria-hidden="true">↗</span>
-              </TrackedLink>
-              <TrackedLink href="#example" event="benchmark_browse_click" source="homepage-example" element="home_example_anchor" className="home-text-link">
-                See an example <span className="home-example-arrow" aria-hidden="true"><span>→</span><span>↓</span></span>
+                Get my free brand audit
               </TrackedLink>
             </div>
             <p className="home-offer-timing">Emailed within 48 hours · No call required</p>
-            <p className="home-offer-assistants">ChatGPT · Claude · Gemini · Perplexity</p>
           </section>
           <section data-journey-section="example" className="home-proof" id="example" aria-labelledby="feature-title">
             {snapshot ? <Feature snapshot={snapshot} /> : (
@@ -118,21 +109,17 @@ export function EditorialHome({ categories, snapshot, today }: Props) {
         </div>
 
         <section id="how-it-works" className="home-audit" aria-labelledby="home-audit-title">
-          <div className="home-audit-intro" data-journey-section="process">
-            <h2 id="home-audit-title">What you get in a free audit</h2>
-            <p>Share your brand, category, and email. You’ll get a report on your brand and its competitors, with the original answers attached.</p>
-            <div data-journey-section="final_audit">
-              <TrackedLink href="/audit?source=homepage" event="audit_cta_click" source="homepage" element="home_final_audit" className="button-primary">Get my free brand audit <span aria-hidden="true">↗</span></TrackedLink>
-              <TrackedLink href="/demo" event="benchmark_browse_click" source="homepage-example" element="home_explained_report" className="home-text-link">Open an example audit <span aria-hidden="true">→</span></TrackedLink>
-            </div>
+          <h2 id="home-audit-title" data-journey-section="process">Inside your audit</h2>
+          <div className="home-audit-details" data-journey-section="deliverables"><AuditDeliverables /></div>
+          <div className="home-audit-action" data-journey-section="final_audit">
+            <TrackedLink href="/audit?source=homepage" event="audit_cta_click" source="homepage" element="home_final_audit" className="home-text-link">Request an audit <span aria-hidden="true">→</span></TrackedLink>
           </div>
-          <div data-journey-section="deliverables"><AuditDeliverables /></div>
         </section>
 
         <section className="home-intro" id="what-is-recoscope" aria-labelledby="home-intro-title">
           <div className="home-intro-heading">
             <h2 id="home-intro-title">What is RecoScope?</h2>
-            <p>RecoScope asks four AI assistants the same shopping questions and publishes their answers. See where your brand shows up, who gets ranked first, and the answers behind each finding.</p>
+            <p>We ask ChatGPT, Claude, Gemini, and Perplexity the same shopping questions. The public benchmarks show the original answers and how brand mentions and rankings differ.</p>
           </div>
           <IntroTrailer />
         </section>
