@@ -2147,7 +2147,46 @@ export const wirelessEarbudsNovemberDExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer];
+export const proteinPowderNovemberDExplainer = {
+  "id": "protein-powder-2026-11-d-what-tipped-the-pick",
+  "approved": true,
+  "approvedSha256": "5cdd1c66853210d57fc0f16eba5cde4be2aab85ecee8e435505fdb84e178f0fb",
+  "category": "protein-powder",
+  "runId": 211,
+  "period": "2026-11-D",
+  "collected": "2026-11-30",
+  "collectedLabel": "November 30, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "What tipped each first-place pick?",
+  "duration": "39-second brief",
+  "src": "/tracker-media/protein-powder/2026-11-d/protein-powder-explainer.mp4",
+  "poster": "/tracker-media/protein-powder/2026-11-d/explainer-poster.png",
+  "captions": "/tracker-media/protein-powder/2026-11-d/explainer.en.vtt",
+  "summary": [
+    "Three of the four comparative answers put Transparent Labs first. Claude, Gemini and Perplexity highlighted its whey isolate and protein per serving. ChatGPT put Optimum Nutrition first and framed it as an everyday choice on price and availability.",
+    "Optimum Nutrition appeared in 11 of 12 answers. Transparent Labs appeared in 8. Optimum Nutrition and Orgain each appeared in all four under-$50 answers. These captured responses do not verify product, nutrition, certification, price or availability claims.",
+    "Show the protein source and grams per serving for the exact product and flavor. For a value comparison, make package price, serving count and cost per serving easy to find together."
+  ],
+  "transcript": [
+    {
+      "text": "Three AIs ranked Transparent Labs first. ChatGPT picked Optimum Nutrition. Here’s what tipped each pick, and what to show on your product page."
+    },
+    {
+      "text": "The three Transparent Labs answers highlighted its whey isolate and protein per serving. ChatGPT framed Optimum Nutrition as the everyday pick, balancing price and availability."
+    },
+    {
+      "text": "If you sell on formulation, make the protein source and grams per serving easy to find. If you sell on value, show the package price, serving count, and cost per serving together."
+    },
+    {
+      "text": "That’s what the captured answers emphasized. Check each claim against the exact product and flavor."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
