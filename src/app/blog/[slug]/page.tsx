@@ -61,6 +61,40 @@ function headingId(text: string) {
     .replace(/^-|-$/g, "");
 }
 
+function isTableStart(line: string, divider = "") {
+  return line.trim().startsWith("|") && /^\|(?:\s*:?-{3,}:?\s*\|)+$/.test(divider.trim());
+}
+
+function tableCells(line: string) {
+  return line.trim().replace(/^\||\|$/g, "").split("|").map((cell) => cell.trim());
+}
+
+function MarkdownTable({ headers, rows }: { headers: string[]; rows: string[][] }) {
+  return (
+    <table className="w-full table-fixed border-collapse text-left text-sm leading-snug text-[var(--ink)]">
+      <thead className="bg-[var(--surface-light)]">
+        <tr className="border-y border-[var(--line)]">
+          {headers.map((header, index) => (
+            <th key={index} scope="col" className={`break-words px-2 py-3 sm:px-4 ${index === 0 ? "w-[24%]" : ""}`}>
+              {renderInline(header)}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map(([label, ...values], index) => (
+          <tr key={index} className="border-b border-[var(--line)]">
+            <th scope="row" className="px-2 py-3 align-top font-medium sm:px-4">{renderInline(label)}</th>
+            {headers.slice(1).map((_, column) => (
+              <td key={column} className="px-2 py-3 align-top tabular-nums sm:px-4">{renderInline(values[column] ?? "")}</td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
 function renderMarkdown(content: string) {
   const lines = content.trim().split("\n");
   const elements: React.ReactNode[] = [];
@@ -73,6 +107,15 @@ function renderMarkdown(content: string) {
     if (line.trim() === "---") {
       elements.push(<hr key={key++} className="my-10 border-white/5" />);
       i++;
+    } else if (isTableStart(line, lines[i + 1])) {
+      const headers = tableCells(line);
+      const rows: string[][] = [];
+      i += 2;
+      while (lines[i]?.trim().startsWith("|")) {
+        rows.push(tableCells(lines[i]));
+        i++;
+      }
+      elements.push(<MarkdownTable key={key++} headers={headers} rows={rows} />);
     } else if (line.startsWith("### ")) {
       elements.push(
         <h3
@@ -155,6 +198,7 @@ function renderMarkdown(content: string) {
         !lines[i].startsWith("> ") &&
         !lines[i].startsWith("- ") &&
         !lines[i].startsWith("* ") &&
+        !isTableStart(lines[i], lines[i + 1]) &&
         !lines[i].match(/^\d+\. /)
       ) {
         paraLines.push(lines[i]);
