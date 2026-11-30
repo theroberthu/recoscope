@@ -17,6 +17,12 @@ export interface BlogPost {
     caption: string;
     brands: [string, string];
     rows: { metric: string; values: [string, string] }[];
+    productPhotos?: [{ src: string; alt: string }, { src: string; alt: string }];
+    firstPlaces?: {
+      section: string;
+      caption: string;
+      assistants: [string[], string[]];
+    };
   };
   content: string;
 }

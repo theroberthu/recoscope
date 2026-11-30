@@ -1,6 +1,7 @@
 import { socialImage } from "@/lib/social-image.mjs";
 import { isoDate } from "@/lib/seo.mjs";
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug, type BlogPost } from "@/lib/blog";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/seo/JsonLd";
@@ -95,7 +96,7 @@ function MarkdownTable({ headers, rows }: { headers: string[]; rows: string[][] 
   );
 }
 
-function renderMarkdown(content: string) {
+function renderMarkdown(content: string, comparison?: BlogPost["comparison"]) {
   const lines = content.trim().split("\n");
   const elements: React.ReactNode[] = [];
   let i = 0;
@@ -128,15 +129,22 @@ function renderMarkdown(content: string) {
       );
       i++;
     } else if (line.startsWith("## ")) {
+      const title = line.slice(3);
+      const id = headingId(title);
       elements.push(
         <h2
-          id={headingId(line.slice(3))}
+          id={id}
           key={key++}
           className="mt-12 text-xl font-bold text-white"
         >
-          {line.slice(3)}
+          {title}
         </h2>,
       );
+      if (comparison?.firstPlaces?.section === id) {
+        elements.push(
+          <FirstPlaceFigure key={key++} brands={comparison.brands} firstPlaces={comparison.firstPlaces} />,
+        );
+      }
       i++;
     } else if (line.startsWith("> ")) {
       const quoteLines: string[] = [];
@@ -276,7 +284,24 @@ function ComparisonTable({ comparison }: { comparison: NonNullable<BlogPost["com
       <thead className="bg-[var(--surface-light)]">
         <tr className="border-y border-[var(--line)]">
           <th scope="col" className="w-[40%] px-2 py-3 sm:px-4">Metric</th>
-          {comparison.brands.map((brand) => <th scope="col" key={brand} className="break-words px-1.5 py-3 text-center sm:px-4">{brand}</th>)}
+          {comparison.brands.map((brand, index) => {
+            const photo = comparison.productPhotos?.[index];
+            return (
+              <th scope="col" key={brand} className="break-words px-1.5 py-3 text-center sm:px-4">
+                {photo && (
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={520}
+                    height={520}
+                    sizes="(min-width: 640px) 112px, 72px"
+                    className="mx-auto mb-2 h-[72px] w-[72px] object-contain sm:h-28 sm:w-28"
+                  />
+                )}
+                {brand}
+              </th>
+            );
+          })}
         </tr>
       </thead>
       <tbody>
@@ -288,6 +313,40 @@ function ComparisonTable({ comparison }: { comparison: NonNullable<BlogPost["com
         ))}
       </tbody>
     </table>
+  );
+}
+
+type Comparison = NonNullable<BlogPost["comparison"]>;
+
+function FirstPlaceFigure({
+  brands,
+  firstPlaces,
+}: {
+  brands: Comparison["brands"];
+  firstPlaces: NonNullable<Comparison["firstPlaces"]>;
+}) {
+  const total = firstPlaces.assistants.flat().length;
+  return (
+    <figure className="border-y border-[var(--line)] bg-[var(--surface-light)] px-4 py-4 text-sm text-[var(--ink)] sm:px-5">
+      <figcaption className="mb-3 font-semibold">{firstPlaces.caption}</figcaption>
+      <dl className="grid grid-cols-2 gap-x-4 gap-y-2 sm:gap-x-6">
+        {brands.map((brand, index) => {
+          const assistants = firstPlaces.assistants[index];
+          return (
+            <div key={brand} className="min-w-0">
+              <dt className="font-semibold">{brand}</dt>
+              <dd className="mt-1">
+                <strong className="text-2xl font-semibold tabular-nums">{assistants.length}/{total}</strong>
+                <div aria-hidden="true" className="my-2 h-1.5 bg-[var(--line)]">
+                  <div className="h-full bg-[var(--brand)]" style={{ width: `${total ? assistants.length / total * 100 : 0}%` }} />
+                </div>
+                <span className="text-[var(--secondary)]">{assistants.join(", ")}</span>
+              </dd>
+            </div>
+          );
+        })}
+      </dl>
+    </figure>
   );
 }
 
@@ -333,6 +392,9 @@ export default async function BlogPostPage({ params }: Props) {
           <>
             <p className="mt-4 text-base leading-relaxed text-[var(--secondary)]">{post.excerpt}</p>
             <ComparisonTable comparison={post.comparison} />
+            {post.comparison.productPhotos && (
+              <p className="mt-2 text-sm text-[var(--secondary)]">Example product packaging. Counts are for each brand.</p>
+            )}
           </>
         ) : (
           <div className="rule-summary">
@@ -353,7 +415,7 @@ export default async function BlogPostPage({ params }: Props) {
           </details>
         )}
         <div className="mt-10 space-y-4 text-base leading-[1.8]">
-          {renderMarkdown(post.content)}
+          {renderMarkdown(post.content, post.comparison)}
         </div>
 
         <aside className="audit-callout mt-12">
