@@ -83,9 +83,7 @@ export function CategoryPoll() {
   const results = reply?.choice ? reply.results : null;
   function renderPoll(headingId: string) {
     return <aside className="category-poll" aria-labelledby={headingId}>
-    <p className="editorial-kicker">Help shape the research</p>
     <h3 id={headingId}>What should we benchmark next?</h3>
-    <p className="category-poll-deck">Pick a new category for a future AI comparison.</p>
     <noscript><p className="category-poll-note">Enable JavaScript to vote, or use the category suggestion form below.</p></noscript>
     {reply?.preview && <p className="category-poll-preview">Private preview · Test votes only</p>}
     {results ? <div>
@@ -115,7 +113,10 @@ export function CategoryPoll() {
   }
 
   return <div className="category-poll-slot" ref={root}>
-    <div className="category-poll-desktop">{renderPoll(`${id}-inline-heading`)}</div>
+    <details className="category-poll-desktop">
+      <summary>{reply?.choice ? "See the category vote" : "Vote for the next category"}</summary>
+      {renderPoll(`${id}-inline-heading`)}
+    </details>
     <div className="category-poll-mobile">
       <button ref={launcher} className="category-poll-launcher" type="button" aria-haspopup="dialog" aria-controls={`${id}-dialog`} aria-expanded={open}
         onClick={() => {

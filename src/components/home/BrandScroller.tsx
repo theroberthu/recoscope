@@ -42,9 +42,11 @@ function LeaderLogo({ brand }: { brand: string }) {
 export function BrandScroller({
   leaders,
   today,
+  embedded = false,
 }: {
   leaders: HomeBrandLeader[];
   today: string;
+  embedded?: boolean;
 }) {
   const rail = useRef<HTMLUListElement>(null);
   const [bounds, setBounds] = useState({ start: true, end: true });
@@ -77,15 +79,19 @@ export function BrandScroller({
   };
   return (
     <section
-      id="brand-leaders"
+      id={embedded ? undefined : "brand-leaders"}
       data-journey-section="brand_leaders"
       className="page-shell home-brand-strip"
       aria-labelledby="brand-leaders-title"
     >
       <div className="home-brand-heading">
         <div>
-          <p className="eyebrow">Across our latest benchmarks</p>
-          <h2 id="brand-leaders-title">Most-mentioned brands</h2>
+          {embedded ? <h3 id="brand-leaders-title" className="sr-only">Most-mentioned brands</h3> : (
+            <>
+              <p className="eyebrow">Across our latest benchmarks</p>
+              <h2 id="brand-leaders-title">Most-mentioned brands</h2>
+            </>
+          )}
         </div>
         <div
           className="home-brand-controls"
