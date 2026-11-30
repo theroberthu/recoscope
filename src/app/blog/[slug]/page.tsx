@@ -2,7 +2,7 @@ import { socialImage } from "@/lib/social-image.mjs";
 import { isoDate } from "@/lib/seo.mjs";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getAllPosts, getPostBySlug } from "@/lib/blog";
+import { getAllPosts, getPostBySlug, type BlogPost } from "@/lib/blog";
 import { ArticleSchema, BreadcrumbSchema } from "@/components/seo/JsonLd";
 
 const MONTHS = [
@@ -225,6 +225,28 @@ function renderInline(text: string): React.ReactNode {
   return result;
 }
 
+function ComparisonTable({ comparison }: { comparison: NonNullable<BlogPost["comparison"]> }) {
+  return (
+    <table className="mt-6 w-full table-fixed border-collapse text-left text-sm text-[var(--ink)]">
+      <caption className="mb-3 text-left text-base font-semibold">{comparison.caption}</caption>
+      <thead className="bg-[var(--surface-light)]">
+        <tr className="border-y border-[var(--line)]">
+          <th scope="col" className="w-[40%] px-2 py-3 sm:px-4">Metric</th>
+          {comparison.brands.map((brand) => <th scope="col" key={brand} className="break-words px-1.5 py-3 text-center sm:px-4">{brand}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        {comparison.rows.map((row) => (
+          <tr key={row.metric} className="border-b border-[var(--line)]">
+            <th scope="row" className="px-2 py-3 font-medium sm:px-4">{row.metric}</th>
+            {row.values.map((value, index) => <td key={comparison.brands[index]} className="px-2 py-3 text-center font-semibold tabular-nums sm:px-4">{value}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
@@ -235,9 +257,7 @@ export default async function BlogPostPage({ params }: Props) {
     .split("\n")
     .filter((line) => line.startsWith("## "))
     .map((line) => line.slice(3));
-  const category = post.slug.includes("lawn-fertilizer")
-    ? "lawn-fertilizer"
-    : "";
+  const category = post.category ?? (post.slug.includes("lawn-fertilizer") ? "lawn-fertilizer" : "");
 
   return (
     <div className="bg-dot-grid min-h-screen">
@@ -257,18 +277,25 @@ export default async function BlogPostPage({ params }: Props) {
         ]}
       />
 
-      <article className="mx-auto max-w-3xl px-6 pb-20 pt-20">
+      <article className={`mx-auto max-w-3xl pb-20 ${post.comparison ? "px-4 pt-7 sm:px-6 sm:pt-12" : "px-6 pt-20"}`}>
         <p className="font-mono text-[11px] text-white/25">
           {formatDate(post.publish_date)} &middot; {post.author}
         </p>
-        <h1 className="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        <h1 className={`mt-4 font-bold tracking-tight text-white sm:text-4xl ${post.comparison ? "text-[28px] leading-[1.15]" : "text-3xl"}`}>
           {post.title}
         </h1>
 
-        <div className="rule-summary">
-          <p className="eyebrow">At a glance</p>
-          <p>{post.excerpt}</p>
-        </div>
+        {post.comparison ? (
+          <>
+            <p className="mt-4 text-base leading-relaxed text-[var(--secondary)]">{post.excerpt}</p>
+            <ComparisonTable comparison={post.comparison} />
+          </>
+        ) : (
+          <div className="rule-summary">
+            <p className="eyebrow">At a glance</p>
+            <p>{post.excerpt}</p>
+          </div>
+        )}
         {headings.length > 2 && (
           <details className="contents-disclosure">
             <summary>In this article</summary>
