@@ -12,6 +12,12 @@ export interface BlogPost {
   excerpt: string;
   author: string;
   tags: string[];
+  category?: string;
+  comparison?: {
+    caption: string;
+    brands: [string, string];
+    rows: { metric: string; values: [string, string] }[];
+  };
   content: string;
 }
 
@@ -30,6 +36,8 @@ export function getAllPosts(): BlogPost[] {
         excerpt: data.excerpt ?? "",
         author: data.author ?? "RecoScope",
         tags: data.tags ?? [],
+        category: data.category,
+        comparison: data.comparison,
         content,
       };
     })
