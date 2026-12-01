@@ -6,6 +6,8 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
   // Verified first public deployment of the reviewed media.
+  "skincare-2026-12-a-price-the-starter-routine": ["2026-12-01T22:11:08.159Z", 36.2],
+  // Verified first public deployment of the reviewed media.
   "standing-desks-2026-12-a-the-price-detail": ["2026-12-01T19:16:50.688Z", 35.967],
   // Verified first public deployment of the reviewed media.
   "protein-powder-2026-11-d-what-tipped-the-pick": ["2026-11-30T13:28:29.488Z", 39.1],
