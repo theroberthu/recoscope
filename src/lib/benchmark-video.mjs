@@ -2222,7 +2222,43 @@ export const standingDesksDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer];
+export const skincareDecemberAExplainer = {
+  "id": "skincare-2026-12-a-price-the-starter-routine",
+  "approved": true,
+  "approvedSha256": "0bcb294b668ebe9b5b1c49f9e960bc2b7c0ddcc3c24f47612fc3f458b0065c23",
+  "category": "skincare",
+  "runId": 213,
+  "period": "2026-12-A",
+  "collected": "2026-12-01",
+  "collectedLabel": "December 1, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "What belongs in a $50 skincare routine?",
+  "duration": "36-second brief",
+  "src": "/tracker-media/skincare/2026-12-a/skincare-explainer.mp4",
+  "poster": "/tracker-media/skincare/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/skincare/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "CeraVe appeared in 10 of 12 usable answers. La Roche-Posay and The Ordinary each appeared in eight. ChatGPT, Claude, and Perplexity ranked CeraVe first, while Gemini ranked La Roche-Posay first.",
+    "ChatGPT listed a $41.15 starter routine before tax. Adding its separately listed $12.10 optional item would bring the displayed-price example to $53.25 before tax. These are captured prices and a conditional calculation.",
+    "On your product page, show the exact products and sizes in the core routine alongside their combined price. Show optional items separately. The benchmark measures assistant answers and does not verify checkout prices or product claims."
+  ],
+  "transcript": [
+    {
+      "text": "One optional skincare product took this example past fifty dollars. Here’s what brands should price separately."
+    },
+    {
+      "text": "In our December first snapshot, ChatGPT listed a three-product CeraVe starter routine for forty-one dollars and fifteen cents. Its optional twelve-dollar-and-ten-cent product would bring that example to fifty-three dollars and twenty-five cents, before tax."
+    },
+    {
+      "text": "CeraVe also ranked first in three of four comparisons. For your product page, show the exact sizes and price of the core routine together. Give any optional products their own prices."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
