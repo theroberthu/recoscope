@@ -2186,7 +2186,43 @@ export const proteinPowderNovemberDExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer];
+export const standingDesksDecemberAExplainer = {
+  "id": "standing-desks-2026-12-a-the-price-detail",
+  "approved": true,
+  "approvedSha256": "387da2486bb15fcd37a6ef973f0523ffd1b89f15cd005d1604ed0f98aa745852",
+  "category": "standing-desks",
+  "runId": 212,
+  "period": "2026-12-A",
+  "collected": "2026-12-01",
+  "collectedLabel": "December 1, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "The standing desk price detail to show",
+  "duration": "36-second brief",
+  "src": "/tracker-media/standing-desks/2026-12-a/standing-desks-explainer.mp4",
+  "poster": "/tracker-media/standing-desks/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/standing-desks/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "FlexiSpot and UPLIFT appeared in all 12 usable answers. All four assistants ranked UPLIFT first in the comparative prompt. FlexiSpot placed second with ChatGPT, Claude, and Perplexity and third with Gemini.",
+    "Both brands appeared in all four under-$600 answers. Gemini and Perplexity quoted $599 for a 42×30-inch UPLIFT laminate configuration. Gemini quoted different prices for FlexiSpot’s frame and complete desk. The captured answers do not verify checkout prices or product claims.",
+    "Show the complete desk price beside the size and finish, and make clear whether the desktop is included. Perplexity cited a previous RecoScope answer in this comparison."
+  ],
+  "transcript": [
+    {
+      "text": "Two desk brands showed up in every AI answer. UPLIFT won all four comparisons. Here’s what to make clear on your product page."
+    },
+    {
+      "text": "FlexiSpot and UPLIFT both appeared in all four budget answers. Gemini and Perplexity quoted $599 for UPLIFT’s 42-by-30-inch laminate setup. Gemini also gave different prices for the FlexiSpot frame and the complete desk."
+    },
+    {
+      "text": "Put the complete desk price next to the size and finish, and say whether the desktop is included. Those are the details to check against the original answers."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
