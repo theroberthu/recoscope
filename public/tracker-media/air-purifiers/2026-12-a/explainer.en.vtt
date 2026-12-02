@@ -1,48 +1,62 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.490
+1
+00:00:00.000 --> 00:00:01.100
+Air purifiers.
+
+2
+00:00:01.120 --> 00:00:03.840
 Blueair went from third
 with all four assistants
 
-00:00:02.500 --> 00:00:04.080
+3
+00:00:03.840 --> 00:00:05.360
 to first with Gemini.
 
-00:00:04.400 --> 00:00:05.980
-Here’s what air purifier brands
+4
+00:00:05.620 --> 00:00:08.000
+Here’s what brands should
+make easier to compare.
 
-00:00:06.040 --> 00:00:07.580
-should make easier to compare.
-
-00:00:08.360 --> 00:00:10.680
+5
+00:00:08.760 --> 00:00:11.040
 ChatGPT and Claude
 put Levoit first.
 
-00:00:11.260 --> 00:00:12.620
+6
+00:00:11.580 --> 00:00:12.920
 Perplexity chose Winix.
 
-00:00:13.000 --> 00:00:15.810
+7
+00:00:13.220 --> 00:00:16.280
 Same shopper prompt,
 three different first choices.
 
-00:00:16.140 --> 00:00:19.550
+8
+00:00:16.540 --> 00:00:19.960
 The answers weighed room size,
 airflow, and noise differently.
 
-00:00:19.900 --> 00:00:23.020
+9
+00:00:20.420 --> 00:00:23.300
 For the exact model, show
 the clean air delivery rate,
 
-00:00:23.160 --> 00:00:24.370
+10
+00:00:23.460 --> 00:00:24.620
 the room size it covers,
 
-00:00:24.500 --> 00:00:26.740
+11
+00:00:24.740 --> 00:00:26.880
 and the fan speed used
 for the noise rating.
 
-00:00:27.000 --> 00:00:29.640
+12
+00:00:26.880 --> 00:00:29.680
 Those details help people
 compare like for like.
 
-00:00:30.000 --> 00:00:32.740
+13
+00:00:29.980 --> 00:00:32.700
 Explore benchmark at
 getrecoscope.com.
