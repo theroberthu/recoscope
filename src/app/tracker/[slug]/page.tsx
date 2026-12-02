@@ -67,6 +67,8 @@ import { BenchmarkVideo } from "@/components/tracker/BenchmarkVideo";
 import { snapshotVideo } from "@/lib/benchmark-video.mjs";
 import { officeChairsHistory } from "@/lib/office-chairs-history.mjs";
 import { SnapshotComparison } from "@/components/tracker/SnapshotComparison";
+import { TrackerHistory } from "@/components/tracker/TrackerHistory";
+import { compareTrackerSnapshots, previousDatedRun } from "@/lib/tracker-history.mjs";
 import { ReportOpening } from "@/components/tracker/ReportOpening";
 import { reportBriefEvidence } from "@/lib/report-brief.mjs";
 
@@ -581,6 +583,25 @@ export default async function TrackerReportPage({
     );
   }
 
+  const isHistoryPilot = slug === "standing-desks" || slug === "skincare";
+  const previousPilotRun = isHistoryPilot ? previousDatedRun(allRuns, run) : undefined;
+  let pilotHistory = null;
+  if (previousPilotRun) {
+    const [previousMentions, previousPrompts, previousResponses] = await Promise.all([
+      getBrandMentions(previousPilotRun.id),
+      getPromptsForRun(previousPilotRun.id),
+      getAgentResponses(previousPilotRun.id),
+    ]);
+    pilotHistory = compareTrackerSnapshots(
+      {
+        mentions: previousMentions,
+        prompts: previousPrompts,
+        responses: applyRecordedExclusions(previousResponses, previousPilotRun.id),
+      },
+      { mentions, prompts, responses },
+    );
+  }
+
   // --- Dynamic FAQ ---
   const catName = categoryRow.name;
   const topBrand = topBrands[0]?.name ?? "the leading brand";
@@ -741,6 +762,10 @@ export default async function TrackerReportPage({
         </section>
       </div>
 
+      {pilotHistory && previousPilotRun && (
+        <TrackerHistory slug={slug} runs={[previousPilotRun, run]} history={pilotHistory} />
+      )}
+
       <PromptsUsed prompts={prompts} categorySlug={slug} />
 
       <div className="report-results-grid">
@@ -756,6 +781,7 @@ export default async function TrackerReportPage({
             }
             category={slug}
             eligibleAnswers={coverage.eligible}
+            emptyAuditHref={isHistoryPilot ? auditHref(slug) : undefined}
           />
         </section>
         <section
