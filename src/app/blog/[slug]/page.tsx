@@ -284,7 +284,7 @@ function ComparisonTable({ comparison }: { comparison: NonNullable<BlogPost["com
       <caption className="mb-3 text-left text-base font-semibold">{comparison.caption}</caption>
       <thead className="bg-[var(--surface-light)]">
         <tr className="border-y border-[var(--line)]">
-          <th scope="col" className="w-[40%] px-2 py-3 sm:px-4">Metric</th>
+          <th scope="col" className="w-[40%] px-2 py-3 sm:px-4">{comparison.rowHeading ?? "Metric"}</th>
           {comparison.brands.map((brand, index) => {
             const photo = comparison.productPhotos?.[index];
             return (
@@ -308,7 +308,7 @@ function ComparisonTable({ comparison }: { comparison: NonNullable<BlogPost["com
       <tbody>
         {comparison.rows.map((row) => (
           <tr key={row.metric} className="border-b border-[var(--line)]">
-            <th scope="row" className="px-2 py-3 font-medium sm:px-4">{row.metric}</th>
+            <th scope="row" className="px-2 py-3 font-medium sm:px-4">{renderInline(row.metric)}</th>
             {row.values.map((value, index) => <td key={comparison.brands[index]} className="px-2 py-3 text-center font-semibold tabular-nums sm:px-4">{value}</td>)}
           </tr>
         ))}
