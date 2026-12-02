@@ -71,12 +71,13 @@ function tableCells(line: string) {
 }
 
 function MarkdownTable({ headers, rows }: { headers: string[]; rows: string[][] }) {
+  const labelWidth = headers.length === 3 ? "w-[32%] sm:w-[24%]" : "w-[24%]";
   return (
     <table className="w-full table-fixed border-collapse text-left text-sm leading-snug text-[var(--ink)]">
       <thead className="bg-[var(--surface-light)]">
         <tr className="border-y border-[var(--line)]">
           {headers.map((header, index) => (
-            <th key={index} scope="col" className={`break-words px-2 py-3 sm:px-4 ${index === 0 ? "w-[24%]" : ""}`}>
+            <th key={index} scope="col" className={`break-words px-2 py-3 sm:px-4 ${index === 0 ? labelWidth : ""}`}>
               {renderInline(header)}
             </th>
           ))}
@@ -85,9 +86,9 @@ function MarkdownTable({ headers, rows }: { headers: string[]; rows: string[][] 
       <tbody>
         {rows.map(([label, ...values], index) => (
           <tr key={index} className="border-b border-[var(--line)]">
-            <th scope="row" className="px-2 py-3 align-top font-medium sm:px-4">{renderInline(label)}</th>
+            <th scope="row" className="break-words px-2 py-3 align-top font-medium sm:px-4">{renderInline(label)}</th>
             {headers.slice(1).map((_, column) => (
-              <td key={column} className="px-2 py-3 align-top tabular-nums sm:px-4">{renderInline(values[column] ?? "")}</td>
+              <td key={column} className="break-words px-2 py-3 align-top tabular-nums sm:px-4">{renderInline(values[column] ?? "")}</td>
             ))}
           </tr>
         ))}
