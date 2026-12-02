@@ -85,9 +85,9 @@ function MarkdownTable({ headers, rows }: { headers: string[]; rows: string[][] 
       <tbody>
         {rows.map(([label, ...values], index) => (
           <tr key={index} className="border-b border-[var(--line)]">
-            <th scope="row" className="px-2 py-3 align-top font-medium sm:px-4">{renderInline(label)}</th>
+            <th scope="row" className="break-words px-2 py-3 align-top font-medium sm:px-4">{renderInline(label)}</th>
             {headers.slice(1).map((_, column) => (
-              <td key={column} className="px-2 py-3 align-top tabular-nums sm:px-4">{renderInline(values[column] ?? "")}</td>
+              <td key={column} className="break-words px-2 py-3 align-top tabular-nums sm:px-4">{renderInline(values[column] ?? "")}</td>
             ))}
           </tr>
         ))}
