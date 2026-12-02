@@ -2258,7 +2258,43 @@ export const skincareDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer];
+export const airPurifiersDecemberAExplainer = {
+  "id": "air-purifiers-2026-12-a-blueair-moved-up",
+  "approved": true,
+  "approvedSha256": "dcf9900af7c67a0ada7f6725d975d8dea30a54e80cc6fa27cc7cd71eca3679d0",
+  "category": "air-purifiers",
+  "runId": 214,
+  "period": "2026-12-A",
+  "collected": "2026-12-02",
+  "collectedLabel": "December 2, 2026",
+  "context": "10 of 12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Blueair moved from third to first with Gemini.",
+  "duration": "33-second brief",
+  "src": "/tracker-media/air-purifiers/2026-12-a/air-purifiers-explainer.mp4",
+  "poster": "/tracker-media/air-purifiers/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/air-purifiers/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "On November 25, all four assistants ranked Blueair third. On December 2, Gemini ranked it first. ChatGPT and Claude ranked Levoit first, and Perplexity ranked Winix first.",
+    "Levoit appeared in all 10 usable answers. Gemini’s discovery and budget prompts were unavailable after retries. All four comparative answers were usable.",
+    "Show clean air delivery rate, the conditions used to measure room coverage, and the fan speed used for the noise rating. The comparison describes captured answers for the saved shopper scenario. Product, price, and safety claims were not independently verified."
+  ],
+  "transcript": [
+    {
+      "text": "Air purifiers. Blueair went from third with all four assistants to first with Gemini. Here’s what brands should make easier to compare."
+    },
+    {
+      "text": "ChatGPT and Claude put Levoit first. Perplexity chose Winix. Same shopper prompt, three different first choices."
+    },
+    {
+      "text": "The answers weighed room size, airflow, and noise differently. For the exact model, show the clean air delivery rate, the room size it covers, and the fan speed used for the noise rating. Those details help people compare like for like."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
