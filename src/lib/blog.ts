@@ -15,6 +15,7 @@ export interface BlogPost {
   category?: string;
   comparison?: {
     caption: string;
+    rowHeading?: string;
     brands: [string, string];
     rows: { metric: string; values: [string, string] }[];
     productPhotos?: [{ src: string; alt: string }, { src: string; alt: string }];
