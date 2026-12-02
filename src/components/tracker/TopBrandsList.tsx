@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef, useId } from "react";
+import { TrackedLink } from "@/components/TrackedLink";
 import { BrandMark } from "./TrackerMedia";
 import { trackPostHog } from "@/lib/posthog";
 
@@ -29,6 +30,7 @@ interface TopBrandsListProps {
   droppedBrands?: DroppedBrand[];
   category?: string;
   eligibleAnswers?: number;
+  emptyAuditHref?: string;
 }
 
 const COLLAPSED_COUNT = 5;
@@ -64,6 +66,7 @@ export function TopBrandsList({
   droppedBrands,
   category,
   eligibleAnswers,
+  emptyAuditHref,
 }: TopBrandsListProps) {
   const [expanded, setExpanded] = useState(false);
   const [query, setQuery] = useState("");
@@ -157,9 +160,22 @@ export function TopBrandsList({
         </details>
       )}
 
-      {search && visibleBrands.length === 0 && <p className="report-brand-empty">
-        No matching brand in this captured snapshot. This does not establish your brand’s overall AI visibility.
-      </p>}
+      {search && visibleBrands.length === 0 && (
+        <div className="report-brand-empty">
+          <p>No matching brand in this captured snapshot. This does not establish your brand’s overall AI visibility.</p>
+          {emptyAuditHref && (
+            <TrackedLink
+              className="mt-2 inline-flex min-h-11 items-center gap-2 font-semibold text-[var(--brand)] underline underline-offset-4"
+              href={emptyAuditHref}
+              event="audit_cta_click"
+              source="report"
+              element="report_brand_search_empty_audit"
+            >
+              Check my brand <span aria-hidden="true">→</span>
+            </TrackedLink>
+          )}
+        </div>
+      )}
 
       <div className="mt-6 space-y-1.5 report-brand-list">
         {visibleBrands.map((brand) => {
