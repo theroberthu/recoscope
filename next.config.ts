@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // The sitemap reads Research frontmatter from disk when requested.
+  outputFileTracingIncludes: {
+    "/sitemap.xml": ["./content/blog/*.mdx"],
+  },
   async redirects() {
     return [
       {
