@@ -97,7 +97,39 @@ function MarkdownTable({ headers, rows }: { headers: string[]; rows: string[][] 
   );
 }
 
-function renderMarkdown(content: string, comparison?: BlogPost["comparison"]) {
+const PRODUCT_PHOTOS_MARKER = "<!-- product photos -->";
+
+function ProductFigure({ figure }: { figure: NonNullable<BlogPost["productFigure"]> }) {
+  return (
+    <figure id="product-photos" className="!mb-8 !mt-7 scroll-mt-28">
+      <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-[var(--line)] bg-[var(--line)]">
+        {figure.products.map((product) => (
+          <li key={product.src} className="min-w-0 bg-[var(--surface-light)]">
+            <div className="relative h-32 bg-white sm:h-48 md:h-52">
+              <div className="absolute inset-2 sm:inset-4">
+                <Image
+                  src={product.src}
+                  alt={product.alt}
+                  fill
+                  sizes="(min-width: 768px) 350px, 45vw"
+                  className="object-contain"
+                />
+              </div>
+            </div>
+            <p className="px-3 py-2.5 text-sm font-semibold leading-snug text-[var(--ink)] sm:px-4">
+              {product.label}
+            </p>
+          </li>
+        ))}
+      </ul>
+      <figcaption className="mt-2.5 text-sm leading-relaxed text-[var(--secondary)]">
+        {renderInline(figure.caption)}
+      </figcaption>
+    </figure>
+  );
+}
+
+function renderMarkdown(content: string, comparison?: BlogPost["comparison"], productFigure?: BlogPost["productFigure"]) {
   const lines = content.trim().split("\n");
   const elements: React.ReactNode[] = [];
   let i = 0;
@@ -106,7 +138,10 @@ function renderMarkdown(content: string, comparison?: BlogPost["comparison"]) {
   while (i < lines.length) {
     const line = lines[i];
 
-    if (line.trim() === "---") {
+    if (line.trim() === PRODUCT_PHOTOS_MARKER) {
+      if (productFigure) elements.push(<ProductFigure key={key++} figure={productFigure} />);
+      i++;
+    } else if (line.trim() === "---") {
       elements.push(<hr key={key++} className="my-10 border-white/5" />);
       i++;
     } else if (isTableStart(line, lines[i + 1])) {
@@ -203,6 +238,7 @@ function renderMarkdown(content: string, comparison?: BlogPost["comparison"]) {
       while (
         i < lines.length &&
         lines[i].trim() !== "" &&
+        lines[i].trim() !== PRODUCT_PHOTOS_MARKER &&
         !lines[i].startsWith("#") &&
         !lines[i].startsWith("> ") &&
         !lines[i].startsWith("- ") &&
@@ -381,7 +417,7 @@ export default async function BlogPostPage({ params }: Props) {
         ]}
       />
 
-      <article className={`mx-auto max-w-3xl pb-20 ${post.comparison ? "px-4 pt-7 sm:px-6 sm:pt-12" : "px-6 pt-20"}`}>
+      <article className={`mx-auto max-w-3xl pb-20 ${post.comparison || post.productFigure ? "px-4 pt-7 sm:px-6 sm:pt-12" : "px-6 pt-20"}`}>
         <p className="font-mono text-[11px] text-white/25">
           {formatDate(post.publish_date)} &middot; {post.author}
         </p>
@@ -397,7 +433,7 @@ export default async function BlogPostPage({ params }: Props) {
               <p className="mt-2 text-sm text-[var(--secondary)]">Example product packaging. Counts are for each brand.</p>
             )}
           </>
-        ) : (
+        ) : !post.productFigure && (
           <div className="rule-summary">
             <p className="eyebrow">At a glance</p>
             <p>{post.excerpt}</p>
@@ -415,8 +451,8 @@ export default async function BlogPostPage({ params }: Props) {
             </nav>
           </details>
         )}
-        <div className="mt-10 space-y-4 text-base leading-[1.8]">
-          {renderMarkdown(post.content, post.comparison)}
+        <div className={`${post.productFigure ? "mt-6" : "mt-10"} space-y-4 text-base leading-[1.8]`}>
+          {renderMarkdown(post.content, post.comparison, post.productFigure)}
         </div>
 
         <aside className="audit-callout mt-12">
