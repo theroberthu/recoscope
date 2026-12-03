@@ -2294,7 +2294,43 @@ export const airPurifiersDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer];
+export const humidifiersDecemberAExplainer = {
+  "id": "humidifiers-2026-12-a-levoit-tied-carepod",
+  "approved": true,
+  "approvedSha256": "11951448bf125d009b9f3a4cb5ca80aece1cd81002a0c61c1ee686c0c5751fe1",
+  "category": "humidifiers",
+  "runId": 215,
+  "period": "2026-12-A",
+  "collected": "2026-12-02",
+  "collectedLabel": "December 2, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Levoit went from unanimous to tied.",
+  "duration": "31-second brief",
+  "src": "/tracker-media/humidifiers/2026-12-a/humidifiers-explainer.mp4",
+  "poster": "/tracker-media/humidifiers/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/humidifiers/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "Levoit appeared in all 12 answers. On November 25, all four assistants ranked Levoit first. On December 2, Gemini and Perplexity ranked Levoit first while ChatGPT and Claude ranked Carepod first.",
+    "Both Carepod-first answers discussed removable or washable parts. Levoit and Dreo appeared in all four under-$100 answers. These are captured mentions; product, price and performance claims were not independently verified.",
+    "For the exact model, show how the tank opens, which parts lift out, and which parts the care instructions say are dishwasher-safe."
+  ],
+  "transcript": [
+    {
+      "text": "Humidifiers. Levoit went from all four first places to a tie with Carepod. Here's what the answers tell brand teams to show about cleaning."
+    },
+    {
+      "text": "Levoit still appeared in all twelve answers. Gemini and Perplexity put it first. ChatGPT and Claude put Carepod first, and both talked about parts you can take out and wash."
+    },
+    {
+      "text": "Check your product page for the exact model. Show how the tank opens, what lifts out, and which parts your care instructions say are dishwasher-safe."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
