@@ -13,6 +13,10 @@ export interface BlogPost {
   author: string;
   tags: string[];
   category?: string;
+  productFigure?: {
+    caption: string;
+    products: [{ src: string; alt: string; label: string }, { src: string; alt: string; label: string }];
+  };
   comparison?: {
     caption: string;
     rowHeading?: string;
@@ -44,6 +48,7 @@ export function getAllPosts(): BlogPost[] {
         author: data.author ?? "RecoScope",
         tags: data.tags ?? [],
         category: data.category,
+        productFigure: data.productFigure,
         comparison: data.comparison,
         content,
       };
