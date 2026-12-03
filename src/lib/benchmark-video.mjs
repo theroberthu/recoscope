@@ -2330,7 +2330,43 @@ export const humidifiersDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer];
+export const spaceHeatersDecemberAExplainer = {
+  "id": "space-heaters-2026-12-a-three-firsts-to-one",
+  "approved": true,
+  "approvedSha256": "09ca1d7c2cb0ec47377f995077f2ccb03de7b141aec0249b74bd47ff7f535f27",
+  "category": "space-heaters",
+  "runId": 216,
+  "period": "2026-12-A",
+  "collected": "2026-12-03",
+  "collectedLabel": "December 3, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Vornado went from three firsts to one.",
+  "duration": "29-second brief",
+  "src": "/tracker-media/space-heaters/2026-12-a/space-heaters-explainer.mp4",
+  "poster": "/tracker-media/space-heaters/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/space-heaters/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "Vornado ranked first in three of four comparative answers on November 27 and one of four on December 3. ChatGPT and Gemini ranked De’Longhi first and both discussed fanless heat. Claude chose Dreo, and Perplexity chose Vornado.",
+    "Dreo appeared in all 12 usable answers and all four under-$100 answers. These are recorded mentions. Product, price, and safety claims were not independently verified.",
+    "Show the heating type for the exact model. If you publish a noise measurement, give the setting, measurement distance, and units."
+  ],
+  "transcript": [
+    {
+      "text": "Space heaters. Vornado went from three first places to one. Two assistants put De’Longhi first. Here’s what they noticed about noise."
+    },
+    {
+      "text": "ChatGPT and Gemini both pointed to fanless heat. Claude picked Dreo, which appeared in all twelve answers. Perplexity still picked Vornado."
+    },
+    {
+      "text": "For the exact model, name the heating type. If you publish a noise figure, give the setting and measurement distance. That helps people compare the numbers."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
