@@ -12,8 +12,8 @@ test("same-day releases put the newest published snapshot first", () => {
 });
 
 test("watch listing requires exact published evidence and never substitutes another snapshot", () => {
-  assert.equal(publicWatchVideos(runs).length, 52);
-  assert.deepEqual(publicWatchVideos(runs).slice(0, 4).map((video) => video.runId), [217, 216, 215, 214]);
+  assert.equal(publicWatchVideos(runs).length, 53);
+  assert.deepEqual(publicWatchVideos(runs).slice(0, 5).map((video) => video.runId), [218, 217, 216, 215, 214]);
   assert.equal(publicWatchVideos([]).length, 0);
   for (const change of [{ id: -1 }, { category_slug: "private-category" }, { period_label: "2099-12-A" }, { run_date: "2025-01-01" }]) {
     assert.equal(publicWatchVideos(runs.map((run) => ({ ...run, ...change }))).length, 0);

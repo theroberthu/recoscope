@@ -2402,7 +2402,46 @@ export const dogFoodDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer];
+export const officeChairsDecemberAExplainer = {
+  "id": "office-chairs-2026-12-a-what-changed-under-400",
+  "approved": true,
+  "category": "office-chairs",
+  "runId": 218,
+  "period": "2026-12-A",
+  "collected": "2026-12-04",
+  "collectedLabel": "December 4, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Steelcase led. What changed at $400?",
+  "duration": "39-second brief",
+  "approvedSha256": "0d43b628c2750bb7399894091dd54ac50ef3572a36c4498713401e0ff3cdd353",
+  "src": "/tracker-media/office-chairs/2026-12-a/office-chairs-explainer.mp4",
+  "poster": "/tracker-media/office-chairs/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/office-chairs/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "Steelcase ranked first in three of four comparative answers. Claude ranked the Herman Miller Embody first in its ordered model list. Branch was the most-mentioned brand across all twelve usable answers.",
+    "Only Gemini mentioned Steelcase in its under-$400 answer. It estimated $250–$400 for a locally used Leap V2 or Amia and $600–$750 for refurbished units with warranties. Both price ranges came from one captured answer.",
+    "Show the exact model, condition, price, and warranty together on each listing. Then check which offer appears in answers at your target price."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for office chairs, and what changed under four hundred dollars?"
+    },
+    {
+      "text": "Steelcase ranked first in three of four comparisons. In the budget answers, only Gemini mentioned it."
+    },
+    {
+      "text": "Gemini estimated two hundred fifty to four hundred dollars for a used Leap V2 or Amia locally. Its estimate for refurbished units with warranties was six hundred to seven hundred fifty. Both ranges came from one answer."
+    },
+    {
+      "text": "If you sell chairs, put the exact model, condition, price, and warranty together on each listing. Then check which offer shows up when AI gets your target price."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
