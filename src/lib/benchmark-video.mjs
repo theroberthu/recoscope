@@ -2366,7 +2366,43 @@ export const spaceHeatersDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer];
+export const dogFoodDecemberAExplainer = {
+  "id": "dog-food-2026-12-a-first-choice-bag-size",
+  "approved": true,
+  "category": "dog-food",
+  "runId": 217,
+  "period": "2026-12-A",
+  "collected": "2026-12-04",
+  "collectedLabel": "December 4, 2026",
+  "context": "11 usable answers · Four AI assistants · Three prompt types",
+  "title": "All four ranked Purina Pro Plan first.",
+  "duration": "34-second brief",
+  "approvedSha256": "63282bd35486f797c823a0f9650e14bb366671f312e4d689cd5cc6b646ed43e2",
+  "src": "/tracker-media/dog-food/2026-12-a/dog-food-explainer.mp4",
+  "poster": "/tracker-media/dog-food/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/dog-food/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "Purina Pro Plan appeared in 10 of 11 usable answers. All four comparative answers put it first, with Hill’s Science Diet second and Royal Canin third.",
+    "All four answers to the under-$70-per-bag prompt mentioned Purina Pro Plan. Perplexity cited one Large Breed Adult listing at about $77 and pointed to smaller bags. These are prices cited in the captured answers.",
+    "Check that the exact formula, package weight and price per pound match between your product page and retailer listings."
+  ],
+  "transcript": [
+    {
+      "text": "Dog food. All four AI assistants ranked Purina Pro Plan first. Add a seventy-dollar limit, and the bag size changes the answer."
+    },
+    {
+      "text": "All four budget answers still mentioned Pro Plan. But Perplexity cited one Large Breed Adult bag at about seventy-seven dollars, and pointed to smaller bags. Those are prices the assistants cited."
+    },
+    {
+      "text": "If you run a pet food brand, check the exact formula, bag weight, and price per pound on your product page and retailer listings. Give assistants enough detail to compare the same bag."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
