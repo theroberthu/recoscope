@@ -2441,7 +2441,46 @@ export const officeChairsDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer];
+export const runningShoesDecemberAExplainer = {
+  "id": "running-shoes-2026-12-a-what-changed-under-150",
+  "approved": true,
+  "category": "running-shoes",
+  "runId": 219,
+  "period": "2026-12-A",
+  "collected": "2026-12-05",
+  "collectedLabel": "December 5, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "ASICS led. The budget changed the model.",
+  "duration": "33-second brief",
+  "approvedSha256": "23076fa68786fda30cfa276e0669f03fa169817e68f66c49e4050a10237eaa3d",
+  "src": "/tracker-media/running-shoes/2026-12-a/running-shoes-explainer.mp4",
+  "poster": "/tracker-media/running-shoes/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/running-shoes/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "ASICS and Brooks each appeared in 12 of 12 answers. ASICS ranked first in all three explicitly ranked comparisons. Claude grouped Brooks, ASICS and HOKA in a top tier and gave no single winner.",
+    "All three ranked answers highlighted the ASICS Novablast 6. In the separate under-$150 answer, Gemini pointed to the previous Novablast 5 on discount. The captured answer did not verify the current offer.",
+    "Follow the recommendation to the listing and check the exact shoe generation, available sizes and price against your retailer feed."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for running shoes?"
+    },
+    {
+      "text": "ASICS led all three ranked comparisons. Claude had a top tier with no single winner."
+    },
+    {
+      "text": "All three ranked answers highlighted the Novablast 6. Ask for shoes under $150, and Gemini points to the older Novablast 5 on discount."
+    },
+    {
+      "text": "If you sell running shoes, follow the product link. Can shoppers tell which generation they’re seeing, which sizes are available, and what they’ll actually pay? Check that your product page and retailer feed agree."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
