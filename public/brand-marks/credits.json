@@ -204,6 +204,13 @@
       "image_url": "https://corp.asics.com/system/assets/logo-asics.svg",
       "method": "Official logo used in the Running Shoes comparison. Reused from the verified benchmark assets with its aspect ratio preserved.",
       "sha256": "b8447d0ea869e09c2bbd721b4e76e3c7cafe071b1ac0d751d02a7add0af528a3"
+    },
+    {
+      "file": "dreame.svg",
+      "source_page": "https://www.dreametech.com/",
+      "image_url": "https://www.dreametech.com/cdn/shop/files/LOGO_B_140x.svg?v=1693556992",
+      "retrieved_on": "2026-11-22",
+      "method": "Official Dreame header wordmark reused from the November 22 benchmark brief."
     }
   ]
 }
