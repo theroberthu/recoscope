@@ -2480,7 +2480,46 @@ export const runningShoesDecemberAExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer];
+export const robotVacuumsDecemberAExplainer = {
+  "id": "robot-vacuums-2026-12-a-same-visibility-different-first-choice",
+  "approved": true,
+  "category": "robot-vacuums",
+  "runId": 220,
+  "period": "2026-12-A",
+  "collected": "2026-12-06",
+  "collectedLabel": "December 6, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Tied on mentions. Only one ranked first.",
+  "duration": "31-second brief",
+  "approvedSha256": "fc1c087e20a13fc1509e83222b0711f53513c1dd2bf812838663b64e0a5a4b81",
+  "src": "/tracker-media/robot-vacuums/2026-12-a/robot-vacuums-explainer.mp4",
+  "poster": "/tracker-media/robot-vacuums/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/robot-vacuums/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "Roborock and Dreame each appeared in all 12 answers. All four brand comparisons put Roborock first and Dreame second.",
+    "Under $500, all four assistants still named Roborock. Their main Roborock picks differed: ChatGPT named Q10 X5+, Claude Q10 S5+, Gemini Qrevo S Pro, and Perplexity Q7 M5+. Prices, availability and dock contents were not verified.",
+    "Follow the recommendation to your product page and retailer feed. Check whether both identify the same variant and included dock."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for robot vacuums in a home with pets?"
+    },
+    {
+      "text": "Roborock, in all four comparisons. But Dreame showed up just as often. Both appeared in all twelve answers."
+    },
+    {
+      "text": "Then we set a five-hundred-dollar budget. All four assistants still named Roborock, but each favored a different model."
+    },
+    {
+      "text": "If you sell robot vacuums, follow the recommendation to the listing. Does it show the exact model suffix and which dock comes in the box? Check both against your retailer feed."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),

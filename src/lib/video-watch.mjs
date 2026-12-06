@@ -6,6 +6,8 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
   // Verified first public deployment of the reviewed media.
+  "robot-vacuums-2026-12-a-same-visibility-different-first-choice": ["2026-12-06T15:30:32.869Z", 30.9],
+  // Verified first public deployment of the reviewed media.
   "running-shoes-2026-12-a-what-changed-under-150": ["2026-12-05T18:35:47.050Z", 32.567],
   // Verified first public deployment of the reviewed media.
   "office-chairs-2026-12-a-what-changed-under-400": ["2026-12-04T21:30:18.661Z", 38.7],
