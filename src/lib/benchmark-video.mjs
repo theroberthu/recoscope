@@ -2558,7 +2558,46 @@ export const electricShaversDecemberAExplainer = {
   "approvedSha256": "64bd898511d874115b117bd872a3ee1ebbb287542714eff2239cf57d6bb861ae"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer];
+export const wirelessEarbudsDecemberAExplainer = {
+  "id": "wireless-earbuds-2026-12-a-brand-rank-budget-split",
+  "approved": true,
+  "category": "wireless-earbuds",
+  "runId": 222,
+  "period": "2026-12-A",
+  "collected": "2026-12-08",
+  "collectedLabel": "December 8, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Sony ranked first. Under $150, Soundcore showed up in every answer.",
+  "duration": "27-second brief",
+  "src": "/tracker-media/wireless-earbuds/2026-12-a/wireless-earbuds-explainer.mp4",
+  "poster": "/tracker-media/wireless-earbuds/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/wireless-earbuds/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "Sony and Apple each appeared in 10 of 12 answers. Sony led both explicit brand rankings. Claude and Perplexity ranked individual earbud models, led by Beats Powerbeats Pro 2 and Apple AirPods Pro 3 respectively, with no recorded brand first place.",
+    "Soundcore appeared in all four under-$150 answers. The captured answers highlighted Liberty 5, Space A40 and Liberty 4 NC. These are captured recommendations, not verified offers or product tests.",
+    "If you sell earbuds, compare the exact model name, phone compatibility and workout-fit details on the product page and retail listings."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for wireless earbuds for the commute and gym?"
+    },
+    {
+      "text": "Sony led both brand rankings. Two other assistants ranked specific models instead."
+    },
+    {
+      "text": "Ask for earbuds under $150, and Soundcore shows up in all four answers, across three models."
+    },
+    {
+      "text": "If you sell earbuds, check that your product page and retail listings agree on the exact model, phone compatibility, and workout fit."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "0e6e06d809d3f321f70352eb3977a1e4688ca3bfbfde080d5a0287cb317c5957"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
