@@ -6,6 +6,8 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
   // Verified first public deployment of the reviewed media.
+  "protein-powder-2026-12-a-four-first-places": ["2026-12-09T18:20:16.638Z", 30.3],
+  // Verified first public deployment of the reviewed media.
   "wireless-earbuds-2026-12-a-brand-rank-budget-split": ["2026-12-08T13:10:53.473Z", 27.067],
   // Verified first public deployment of the reviewed media.
   "electric-shavers-2026-12-a-brand-rank-budget-split": ["2026-12-07T15:12:54.728Z", 29.834],
