@@ -2597,7 +2597,49 @@ export const wirelessEarbudsDecemberAExplainer = {
   "approvedSha256": "0e6e06d809d3f321f70352eb3977a1e4688ca3bfbfde080d5a0287cb317c5957"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer];
+export const proteinPowderDecemberAExplainer = {
+  "id": "protein-powder-2026-12-a-four-first-places",
+  "approved": true,
+  "category": "protein-powder",
+  "runId": 223,
+  "period": "2026-12-A",
+  "collected": "2026-12-09",
+  "collectedLabel": "December 9, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Transparent Labs ranked first four times. Optimum Nutrition appeared in every answer.",
+  "duration": "30-second brief",
+  "src": "/tracker-media/protein-powder/2026-12-a/protein-powder-explainer.mp4",
+  "poster": "/tracker-media/protein-powder/2026-12-a/explainer-poster.png",
+  "captions": "/tracker-media/protein-powder/2026-12-a/explainer.en.vtt",
+  "summary": [
+    "Four assistants ranked Transparent Labs Grass-Fed Whey Isolate first in the December 9 comparisons. It had three of four first places on November 30. ChatGPT switched its first pick from Optimum Nutrition on the same comparison wording.",
+    "Optimum Nutrition appeared in all 12 answers, including all four under-$50 answers. Transparent Labs appeared in nine answers overall and one budget answer. These are captured mentions, not verified prices or product quality.",
+    "If you sell protein powder, label the exact formula, tub size and serving count on your product page. Check that the same package is described consistently in retail listings."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for protein powder?"
+    },
+    {
+      "text": "Transparent Labs won all four comparisons. Last time, it won three."
+    },
+    {
+      "text": "But Optimum Nutrition showed up in every answer, including all four when we capped the budget at fifty dollars."
+    },
+    {
+      "text": "That’s the difference between winning a ranking and staying in the running when the shopper adds a budget."
+    },
+    {
+      "text": "If you sell protein powder, make the tub size and serving count easy to find. Then check that your retailers show the same numbers for the same product."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "cc7b198787da78aaebf0c8138def81a321eca6b884dae2f8e48c8ed75bffae63"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
