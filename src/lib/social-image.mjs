@@ -1,13 +1,24 @@
 import { canonicalUrl, isoDate } from "./seo.mjs";
 import { snapshotVideo } from "./benchmark-video.mjs";
 
-export const SOCIAL_IMAGE_VERSION = "matte-20261121";
-export const SOCIAL_IMAGE_SIZE = { width: 1200, height: 630 };
+export const SOCIAL_IMAGE_VERSION = "matte-centered-20261210";
+export const SOCIAL_IMAGE_SIZE = { width: 1200, height: 627 };
+// Keep all meaningful content inside even the central 1:1 crop.
+export const SOCIAL_CARD_SAFE_WIDTH = 590;
+export const AUDIT_GUIDE_SLUG = "ai-visibility-audit-for-ecommerce-brands";
 export const DEFAULT_SOCIAL_CARD = {
   kicker: "AI visibility research for commerce teams",
   title: "Is AI recommending your competitors?",
   subtitle: "Compare brand mentions and recorded first choices across four AI assistants.",
   context: "ChatGPT · Claude · Gemini · Perplexity",
+  video: false,
+};
+
+const AUDIT_GUIDE_CARD = {
+  kicker: "A practical guide for ecommerce teams",
+  title: "AI visibility audit\nfor ecommerce brands",
+  subtitle: "See where AI mentions your brand, who it ranks first, and what to check on your listings.",
+  context: "Checklist · Real benchmark example",
   video: false,
 };
 
@@ -18,14 +29,21 @@ export function socialImage(type = "site", id) {
     url: canonicalUrl(`/api/og?${query}`),
     ...SOCIAL_IMAGE_SIZE,
     type: "image/png",
-    alt: "RecoScope — brand mentions and recorded AI rankings",
+    alt: type === "article" && id === AUDIT_GUIDE_SLUG
+      ? "RecoScope — AI visibility audit for ecommerce brands"
+      : "RecoScope — brand mentions and recorded AI rankings",
   };
+}
+
+export function articleSocialImage(slug) {
+  return slug === AUDIT_GUIDE_SLUG ? socialImage("article", slug) : socialImage();
 }
 
 // Call only with the existing published/public run query. Never render arbitrary
 // query-string copy, or let a private video registry entry become a public card.
 export function publicSocialCard(type, id, publicRuns, videos) {
   if (type === "site") return DEFAULT_SOCIAL_CARD;
+  if (type === "article") return id === AUDIT_GUIDE_SLUG ? AUDIT_GUIDE_CARD : null;
   if (!["benchmark", "video"].includes(type)) return null;
   const video = type === "video" ? videos.find((item) => item.id === id) : null;
   const run = publicRuns.find((item) => Number(item.id) === Number(video?.runId ?? id));
