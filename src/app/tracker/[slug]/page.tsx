@@ -2,7 +2,6 @@ import { socialImage } from "@/lib/social-image.mjs";
 import { BrandNextStep } from "@/components/AuditJourney";
 import {
   reportUrl as snapshotUrl,
-  CONTENT_UPDATED_AT,
   isoDate,
   latestDate,
 } from "@/lib/seo.mjs";
@@ -678,14 +677,12 @@ export default async function TrackerReportPage({
       <ArticleSchema
         headline={`${catName} AI Benchmark — ${periodDisplay}`}
         description={`${frequencyFinding} Usable answers from ${aiModelLabel}.`}
-        datePublished={run.run_date}
+        collectionDate={run.run_date}
         dateModified={latestDate(
-          CONTENT_UPDATED_AT,
           run.created_at,
           insight?.created_at,
           ...responses.map((r) => r.created_at),
           ...mentions.map((m) => m.created_at),
-          ...allRuns.map((r) => r.created_at),
         )}
         authorName="Robert Hu"
         url={reportUrl}
