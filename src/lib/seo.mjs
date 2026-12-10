@@ -55,22 +55,41 @@ export const ROBERT_HU = {
   ],
 };
 
+// JSON-LD date properties are date-times. Do not turn a known calendar day
+// into an assumed midnight, or guess a timezone from the build environment.
+export function articleTimestamp(value) {
+  if (value instanceof Date) return isoDate(value);
+  if (typeof value !== "string" ||
+      !/^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}(?::?\d{2})?)$/i.test(value)) {
+    return undefined;
+  }
+  return isoDate(value);
+}
+
 export function articleSchemaData({
   headline,
   description,
   datePublished,
   dateModified,
+  collectionDate,
+  imagePaths = [],
   url,
   authorName = "RecoScope",
 }) {
-  const published = isoDate(datePublished);
+  const published = articleTimestamp(datePublished);
+  const modified = articleTimestamp(dateModified);
+  const collected = isoDate(collectionDate)?.slice(0, 10);
+  const image = [...new Set(imagePaths.map((path) => canonicalUrl(path)))];
   return {
     "@context": "https://schema.org",
     "@type": "Article",
     headline,
     description,
-    datePublished: published,
-    dateModified: latestDate(dateModified, published),
+    ...(published ? { datePublished: published } : {}),
+    ...(modified && (!published || Date.parse(modified) >= Date.parse(published))
+      ? { dateModified: modified } : {}),
+    ...(collected ? { temporalCoverage: collected } : {}),
+    ...(image.length ? { image } : {}),
     author: authorName === "Robert Hu" ? ROBERT_HU : PUBLISHER,
     publisher: PUBLISHER,
     mainEntityOfPage: { "@type": "WebPage", "@id": url },

@@ -1,5 +1,5 @@
 import { socialImage } from "@/lib/social-image.mjs";
-import { isoDate } from "@/lib/seo.mjs";
+import { articleTimestamp } from "@/lib/seo.mjs";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -48,8 +48,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: post.title,
       description: post.excerpt,
       type: "article",
-      publishedTime: isoDate(post.publish_date),
-      modifiedTime: isoDate(post.modified_date ?? post.publish_date),
+      publishedTime: articleTimestamp(post.published_at ?? post.publish_date),
+      modifiedTime: articleTimestamp(post.modified_at ?? post.modified_date),
       authors: [post.author],
     },
   };
@@ -404,8 +404,12 @@ export default async function BlogPostPage({ params }: Props) {
       <ArticleSchema
         headline={post.title}
         description={post.excerpt}
-        datePublished={post.publish_date}
-        dateModified={post.modified_date}
+        datePublished={post.published_at ?? post.publish_date}
+        dateModified={post.modified_at ?? post.modified_date}
+        imagePaths={[
+          ...(post.comparison?.productPhotos ?? []),
+          ...(post.productFigure?.products ?? []),
+        ].map((photo) => photo.src)}
         authorName={post.author}
         url={`${baseUrl}/blog/${post.slug}`}
       />
@@ -419,7 +423,9 @@ export default async function BlogPostPage({ params }: Props) {
 
       <article className={`mx-auto max-w-3xl pb-20 ${post.comparison || post.productFigure ? "px-4 pt-7 sm:px-6 sm:pt-12" : "px-6 pt-20"}`}>
         <p className="font-mono text-[11px] text-white/25">
-          {formatDate(post.publish_date)} &middot; {post.author}
+          <time dateTime={articleTimestamp(post.published_at) ?? post.publish_date}>
+            {formatDate(post.publish_date)}
+          </time> &middot; {post.author}
         </p>
         <h1 className={`mt-4 font-bold tracking-tight text-white sm:text-4xl ${post.comparison ? "text-[28px] leading-[1.15]" : "text-3xl"}`}>
           {post.title}

@@ -4,6 +4,7 @@ export function canonicalUrl(path?: string): string;
 export function reportUrl(slug: string, period: string): string;
 export function isoDate(value: unknown): string | undefined;
 export function latestDate(...values: unknown[]): string | undefined;
+export function articleTimestamp(value: unknown): string | undefined;
 export const PUBLISHER: {
   "@type": string;
   "@id": string;
@@ -21,8 +22,10 @@ export const ROBERT_HU: {
 export interface ArticleDataProps {
   headline: string;
   description: string;
-  datePublished: unknown;
+  datePublished?: unknown;
   dateModified?: unknown;
+  collectionDate?: unknown;
+  imagePaths?: readonly string[];
   url: string;
   authorName?: string;
 }

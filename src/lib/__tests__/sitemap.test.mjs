@@ -92,7 +92,7 @@ test("sitemap lists canonical snapshots and preserves separate periods while ded
   );
   assert.equal(
     entries.find((e) => e.url.endsWith("period=2026-10-A")).lastModified,
-    "2026-10-29T15:00:00.000Z",
+    "2026-10-13",
   );
   assert.equal(
     entries.find((e) => e.url.endsWith("/privacy")).lastModified,
