@@ -56,3 +56,55 @@ export function eventParameters(params = {}, audience = "visitor") {
   }));
   return { ...clean, measurement_version: MEASUREMENT_VERSION, audience_type: AUDIENCES.includes(audience) ? audience : "visitor", ...(audience === "qa" ? { debug_mode: true } : {}) };
 }
+
+const COMPARISON_ARTICLES = new Set([
+  "/blog/asics-vs-brooks-running-shoes-ai-recommendations",
+  "/blog/braun-series-6-vs-panasonic-arc5",
+  "/blog/braun-vs-philips-norelco-ai-recommendations",
+  "/blog/levoit-vs-coway-ai-air-purifier-recommendations",
+  "/blog/optimum-nutrition-vs-transparent-labs-ai-recommendations",
+]);
+
+// Existing editorial product references only. Ignore arbitrary outbound
+// links and never send a retailer URL, query string, or referral token.
+const PRODUCT_LINKS = new Map([
+  ["business.walmart.com/ip/Braun-Series-6-6072cc-Men-s-Electric-Shaver-and-Precision-Trimmer-Blue/885604949", "walmart_braun_6072cc"],
+  ["www.walmart.com/ip/885604949", "walmart_braun_6072cc"],
+  ["www.newegg.com/p/10P-01M7-000P6", "newegg_braun_7127cs"],
+  ["shop.panasonic.com/products/arc3-3-blade-mens-electric-shaver", "panasonic_arc3_es_lt67_a"],
+  ["shop.panasonic.com/products/arc5-5-blade-mens-electric-shaver", "panasonic_arc5_es_lv65_s"],
+  ["www.target.com/p/-/A-89603674", "target_braun_5118s"],
+  ["www.usa.philips.com/c-p/S7371_87/norelco-shaver-7300-wet-dry-electric-shaver-series-7000", "philips_norelco_s7371_87"],
+  ["www.asics.co.in/1011b974-250-novablast-5.html", "asics_novablast_5"],
+  ["www.brooksrunning.com/en_us/mens/shoes/road-running-shoes/ghost-18/110493.html", "brooks_ghost_18"],
+]);
+
+export function comparisonKind(page) {
+  const path = safePath(page);
+  if (COMPARISON_ARTICLES.has(path)) return "article";
+  return /^\/prompts\/[a-z0-9-]+$/.test(path) ? "prompt" : "";
+}
+
+/** @returns {{ event: string, params: Record<string, string> } | null} */
+export function comparisonClick(page, href, placement) {
+  const kind = comparisonKind(page);
+  if (!kind || typeof href !== "string" || !href) return null;
+  try {
+    const target = new URL(href, "https://www.getrecoscope.com");
+    if (target.protocol !== "https:" || target.username || target.password) return null;
+    if (target.origin === "https://www.getrecoscope.com" && target.pathname === "/audit") {
+      return { event: "comparison_audit_click", params: {
+        ui_element: safeLabel(placement) || `comparison_${kind}_audit`, destination_path: "/audit",
+      }};
+    }
+    const product = PRODUCT_LINKS.get(target.host + target.pathname);
+    return product ? { event: "comparison_product_click", params: { ui_element: product } } : null;
+  } catch { return null; }
+}
+
+export function comparisonAuditArrival(page, previous, referrer, navigationType) {
+  if (safePath(page) !== "/audit") return null;
+  if (!previous && ["reload", "back_forward"].includes(navigationType)) return null;
+  const from = safePath(previous || referrer);
+  return comparisonKind(from) ? { ui_element: `from_${from}`, destination_path: "/audit" } : null;
+}
