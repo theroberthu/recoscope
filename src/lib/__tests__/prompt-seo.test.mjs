@@ -69,13 +69,23 @@ test("evidence-led search copy applies only to the two exact prompt identities",
   const shaver = promptSearchSummary(promptToSlug("Electric shaver under $150 for sensitive skin daily use?"));
   assert.match(shaver.title, /Under \$150 for Sensitive Skin/);
   assert.equal(shaver.snapshotDate, "2026-05-30");
-  assert.match(shaver.description, /Braun ranked first in all four/);
+  assert.match(shaver.description, /6072cc.*7127cs.*ES-LT67-A/);
+  assert.ok(shaver.description.length <= 160);
+  assert.match(shaver.intro, /Braun ranked first in all four/);
+  assert.equal(shaver.evidencePath, "/tracker/electric-shavers?period=2026-05-D#captured-answers");
+  assert.deepEqual(shaver.modelPicks.map((pick) => pick.model), [
+    "Braun Series 6 6072cc", "Braun Series 7 7127cs", "Braun Series 6", "Braun Series 7", "Panasonic ARC3 ES-LT67-A",
+  ]);
+  assert.match(shaver.modelPicks[0].kit, /cleaning and charging dock/);
+  assert.match(shaver.modelPicks[1].kit, /stand charges only/);
+  assert.equal(shaver.modelPicks[3].quotedPrice, null);
   assert.match(shaver.limitation, /did not verify prices/);
 
   const earbuds = promptSearchSummary(promptToSlug("Compare top wireless earbud brands and rank them, same profile"));
   assert.match(earbuds.description, /Sony took first in two of four/);
   assert.match(earbuds.intro, /Bose appeared in all four answers and received no first-place ranks/);
   assert.equal(earbuds.snapshotDate, "2026-05-25");
+  assert.ok(!("modelPicks" in earbuds));
 
   assert.equal(promptSearchSummary("compare-top-brands-and-rank-them-6537e966"), undefined);
   assert.equal(promptSearchSummary("i-am-a-38-year-old-man-in-the-usa-daily-commuter-who-shaves--fe817e54"), undefined);

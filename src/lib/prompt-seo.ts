@@ -143,12 +143,53 @@ export function promptToDescription(promptText: string, categoryName: string): s
 const promptSearchSummaries = {
   "electric-shaver-under-150-for-sensitive-skin-daily-use-7b25b63c": {
     title: "Electric Shavers Under $150 for Sensitive Skin: AI Picks",
-    description: "Braun ranked first in all four AI answers about shavers under $150 for sensitive skin. Philips Norelco appeared in all four. Prices weren’t verified.",
-    result: "Braun ranked first in all four answers.",
-    intro: "We asked four AI assistants which electric shaver they would recommend for daily use on sensitive skin with a budget under $150. Braun and Philips Norelco each appeared in all four answers. Panasonic appeared in three.",
+    description: "See the Braun 6072cc, Braun 7127cs and Panasonic ES-LT67-A in four AI answers to an under-$150 shaver question. Kit details and unverified price quotes.",
+    result: "Two exact Braun picks, two answers without a model number",
+    intro: "Braun ranked first in all four answers. ChatGPT and Claude named different kits: one with a cleaning dock, the other with a charging stand. Gemini and Perplexity picked a Braun series without naming the specific kit.",
     limitation: "The $150 limit was part of the question. The benchmark did not verify prices or test performance on sensitive skin.",
     snapshotDate: "2026-05-30",
     latestLabel: "See the latest electric shaver benchmark",
+    modelPicks: [
+      {
+        assistant: "ChatGPT · first pick",
+        model: "Braun Series 6 6072cc",
+        kit: "SmartCare cleaning and charging dock, precision trimmer attachment, travel case, power cord and cleaning brush.",
+        quotedPrice: "$119.97",
+        source: {
+          label: "6072cc kit contents",
+          url: "https://business.walmart.com/ip/Braun-Series-6-6072cc-Men-s-Electric-Shaver-and-Precision-Trimmer-Blue/885604949?classType=REGULAR",
+        },
+      },
+      {
+        assistant: "Claude · first pick",
+        model: "Braun Series 7 7127cs",
+        kit: "Charging stand, trimmer attachment and travel case. The stand charges only, unlike the SmartCare dock.",
+        quotedPrice: "About $120–$150",
+        source: { label: "7127cs kit contents", url: "https://www.newegg.com/p/10P-01M7-000P6" },
+      },
+      {
+        assistant: "Gemini · first pick",
+        model: "Braun Series 6",
+        kit: "Also suggested Series 5. No model number or kit contents given.",
+        quotedPrice: "About $70–$100, not tied to an exact kit",
+        source: null,
+      },
+      {
+        assistant: "Perplexity · first pick",
+        model: "Braun Series 7",
+        kit: "No model number or kit contents given.",
+        quotedPrice: null,
+        source: null,
+      },
+      {
+        assistant: "Gemini · second pick",
+        model: "Panasonic ARC3 ES-LT67-A",
+        kit: "Three-blade foil shaver with a built-in pop-up trimmer. The answer did not list separate accessories.",
+        quotedPrice: "About $100–$110",
+        source: { label: "Panasonic model details", url: "https://shop.panasonic.com/products/arc3-3-blade-mens-electric-shaver" },
+      },
+    ],
+    evidencePath: "/tracker/electric-shavers?period=2026-05-D#captured-answers",
   },
   "compare-top-wireless-earbud-brands-and-rank-them-same-profil-a7dbfe14": {
     title: "Wireless Earbuds Ranked by AI: Sony, Apple, Beats and Bose",
