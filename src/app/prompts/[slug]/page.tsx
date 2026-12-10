@@ -2,6 +2,8 @@ import { socialImage } from "@/lib/social-image.mjs";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import { ArticleSchema, BreadcrumbSchema } from "@/components/seo/JsonLd";
+import { canonicalUrl } from "@/lib/seo.mjs";
 import { getAllPublishedPrompts, getPromptDetail } from "@/lib/queries";
 import { resolvePromptSlug, promptToTitle, promptToDescription, promptSearchSummary } from "@/lib/prompt-seo";
 
@@ -63,23 +65,16 @@ export default async function PromptDetailPage({ params }: Props) {
   const summary = promptSearchSummary(found.canonicalSlug);
   const title = summary?.title ?? promptToTitle(promptText, detail.category_name);
   const description = summary?.description ?? promptToDescription(promptText, detail.category_name);
-  const baseUrl = "https://www.getrecoscope.com";
-  const pageSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: title,
-    description,
-    mainEntityOfPage: `${baseUrl}/prompts/${found.canonicalSlug}`,
-    author: { "@type": "Person", name: "Robert Hu" },
-    publisher: { "@type": "Organization", name: "RecoScope", url: baseUrl },
-  };
+  const url = canonicalUrl(`/prompts/${found.canonicalSlug}`);
 
   return (
     <div className="bg-dot-grid min-h-screen">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema).replace(/</g, "\\u003c") }}
-      />
+      <ArticleSchema headline={title} description={description} authorName="Robert Hu" url={url} />
+      <BreadcrumbSchema items={[
+        { name: "Prompts", url: canonicalUrl("/prompts") },
+        { name: detail.category_name, url: canonicalUrl(`/tracker/${detail.category_slug}`) },
+        { name: title, url },
+      ]} />
 
       <article className={`mx-auto max-w-3xl px-6 pb-20 ${summary ? "pt-10 sm:pt-16" : "pt-20"}`}>
         {/* Breadcrumb */}
