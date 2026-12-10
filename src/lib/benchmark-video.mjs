@@ -2639,7 +2639,49 @@ export const proteinPowderDecemberAExplainer = {
   "approvedSha256": "cc7b198787da78aaebf0c8138def81a321eca6b884dae2f8e48c8ed75bffae63"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer];
+export const standingDesksDecemberBExplainer = {
+  "id": "standing-desks-2026-12-b-what-the-price-includes",
+  "approved": true,
+  "approvedSha256": "3fb7e27cc6c4c922ce308f2e6280a190182d5bbb7b412b85c75696a1278fdb8b",
+  "category": "standing-desks",
+  "runId": 224,
+  "period": "2026-12-B",
+  "collected": "2026-12-10",
+  "collectedLabel": "December 10, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "UPLIFT ranked first. What did the under-$600 price include?",
+  "duration": "35-second brief",
+  "src": "/tracker-media/standing-desks/2026-12-b/standing-desks-explainer.mp4",
+  "poster": "/tracker-media/standing-desks/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/standing-desks/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "All four assistants ranked UPLIFT first and FlexiSpot second in the comparison. FlexiSpot appeared in all 12 usable answers and UPLIFT in 11.",
+    "Three under-$600 answers named UPLIFT. Claude quoted about $599 for a V2 base frame without clearly saying whether a top was included. Gemini described a $420 frame plus a separately sourced $150 butcher block. Perplexity named a V3 with a 42×30-inch top starting at exactly $600, not below it.",
+    "Show the total price for each exact desktop size on your product page and retailer listings. Say explicitly whether it is a frame-only price or includes the top. Captured prices and product claims were not independently verified."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for standing desks?"
+    },
+    {
+      "text": "Uplift. All four comparisons put it first."
+    },
+    {
+      "text": "But ask for a desk under six hundred dollars, and that same brand gets three very different price stories."
+    },
+    {
+      "text": "Claude cited a roughly six-hundred-dollar base frame without making clear whether it included the top. Gemini added a separate butcher block. Perplexity included a top, but its price was right at six hundred, not under."
+    },
+    {
+      "text": "If you sell desks, put the total price next to the exact size and tell shoppers whether the top is included. Do the same on your retailer listings."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
