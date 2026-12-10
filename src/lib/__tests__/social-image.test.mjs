@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { benchmarkExplainers, runningShoesNovemberCExplainer as video } from "../benchmark-video.mjs";
-import { DEFAULT_SOCIAL_CARD, publicSocialCard, socialImage } from "../social-image.mjs";
+import { articleSocialImage, AUDIT_GUIDE_SLUG, DEFAULT_SOCIAL_CARD, publicSocialCard, SOCIAL_CARD_SAFE_WIDTH, socialImage } from "../social-image.mjs";
 
 const run = { id: 195, category_slug: "running-shoes", period_label: "2026-11-C", run_date: "2026-11-21" };
 
@@ -10,9 +10,21 @@ test("social image URLs are versioned, landscape and bound to an exact run", () 
   const url = new URL(image.url);
   assert.equal(url.origin, "https://www.getrecoscope.com");
   assert.equal(url.searchParams.get("id"), "195");
-  assert.equal(url.searchParams.get("v"), "matte-20261121");
+  assert.equal(url.searchParams.get("v"), "matte-centered-20261210");
   assert.equal(image.width, 1200);
-  assert.equal(image.height, 630);
+  assert.equal(image.height, 627);
+  assert.ok(SOCIAL_CARD_SAFE_WIDTH <= image.height - 32, "keep 16px on both sides of a square crop");
+});
+
+test("the audit guide has a dedicated share image without accepting arbitrary article copy", () => {
+  const image = articleSocialImage(AUDIT_GUIDE_SLUG);
+  const url = new URL(image.url);
+  assert.equal(url.searchParams.get("type"), "article");
+  assert.equal(url.searchParams.get("id"), AUDIT_GUIDE_SLUG);
+  assert.match(image.alt, /AI visibility audit for ecommerce brands/);
+  assert.equal(publicSocialCard("article", AUDIT_GUIDE_SLUG, [], []).title.replace("\n", " "), "AI visibility audit for ecommerce brands");
+  assert.equal(publicSocialCard("article", "unrecognized-article", [], []), null);
+  assert.deepEqual(articleSocialImage("unrecognized-article"), socialImage());
 });
 
 test("unpublished or mismatched evidence cannot produce a video share card", () => {
