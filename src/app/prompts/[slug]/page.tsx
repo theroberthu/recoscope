@@ -103,6 +103,39 @@ export default async function PromptDetailPage({ params }: Props) {
             <p className="mt-2 max-w-prose text-[14px] leading-relaxed text-white/55">
               {summary.limitation}
             </p>
+            {"modelPicks" in summary && (
+              <section className="mt-5" aria-labelledby="prompt-model-picks">
+                <h3 id="prompt-model-picks" className="text-base font-semibold text-white">Exact models, kit contents and price quotes</h3>
+                <p className="mt-1 text-sm leading-relaxed text-white/60">
+                  Prices are what the assistants quoted on May 30, not verified retail or checkout prices.
+                  Linked product listings describe the kits only.
+                </p>
+                <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+                  {summary.modelPicks.map((pick) => (
+                    <li key={pick.assistant} className="min-w-0 rounded-lg border border-white/10 bg-surface p-4">
+                      <p className="text-xs font-semibold text-white/50">{pick.assistant}</p>
+                      <p className="mt-1 font-semibold text-white">{pick.model}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-white/70">{pick.kit}</p>
+                      <p className="mt-2 text-sm text-white/60">
+                        {pick.quotedPrice ? <>AI quote: {pick.quotedPrice}</> : "No price quoted."}
+                      </p>
+                      {pick.source && (
+                        <a className="mt-2 inline-block text-sm text-cyan underline underline-offset-4" href={pick.source.url}>
+                          {pick.source.label}
+                        </a>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-sm leading-relaxed text-white/70">
+                  <strong>Listing check for brands and retailers.</strong> Put the model suffix and dock type next to
+                  the price. A shopper searching for “Series 7” shouldn’t have to guess whether the kit cleans the shaver or only charges it.
+                </p>
+                <Link href={summary.evidencePath} className="mt-3 inline-block text-sm font-semibold text-cyan underline underline-offset-4">
+                  Read all four May 30 budget answers
+                </Link>
+              </section>
+            )}
             <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-sm">
               <a href="#recorded-answers" className="font-semibold text-cyan underline underline-offset-4">See results by assistant</a>
               <Link href={`/tracker/${detail.category_slug}`} className="text-cyan underline underline-offset-4">{summary.latestLabel}</Link>
