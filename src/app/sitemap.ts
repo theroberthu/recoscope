@@ -47,22 +47,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: canonicalUrl("/terms"), lastModified: "2026-04-11" },
   ];
 
-  // Historical report pages also show the category's evolving history/trend.
-  const categoryDates = new Map<string, string | undefined>();
-  for (const run of runs)
-    categoryDates.set(
-      run.category_slug,
-      latestDate(categoryDates.get(run.category_slug), run.modified_at),
-    );
-
-  // Only canonical dated snapshots go in the sitemap. Rolling category pages
-  // and legacy path aliases point to the dated query URL through metadata/308.
+  // Only canonical dated snapshots go in the sitemap. A new run can add
+  // history navigation, but it does not refresh the older snapshot's evidence.
   const snapshots = runs.map((run) => ({
     url: reportUrl(run.category_slug, run.period_label),
-    lastModified: latestDate(
-      CONTENT_UPDATED_AT,
-      categoryDates.get(run.category_slug),
-    ),
+    lastModified: latestDate(run.modified_at),
   }));
   const promptPages = prompts.map((prompt) => ({
     url: canonicalUrl(`/prompts/${promptPageSlug(prompt, prompts)}`),
@@ -70,7 +59,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
   const blogPages = posts.map((post) => ({
     url: canonicalUrl(`/blog/${post.slug}`),
-    lastModified: latestDate(post.modified_date, post.publish_date),
+    lastModified: latestDate(post.modified_at, post.modified_date, post.published_at, post.publish_date),
   }));
 
   const videoPages: MetadataRoute.Sitemap = publicWatchVideos(runs).map((video) => ({
