@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import vm from "node:vm";
-import { eventParameters, safePath, cleanSession, sanitizeLeadMeasurement, readAudience } from "../journey.mjs";
+import { eventParameters, safePath, cleanSession, sanitizeLeadMeasurement, readAudience, comparisonAuditArrival, comparisonClick, comparisonKind } from "../journey.mjs";
 import { analyticsBootstrapScript } from "../analytics-bootstrap.mjs";
 
 test("UI parameters cannot overwrite acquisition or send personal form values", () => {
@@ -30,4 +30,35 @@ test("visit marker is applied before the first GA config; previews never load GA
   const q=run("www.getrecoscope.com","?rs_traffic=qa");assert.equal(q.calls[0][0],"set");assert.equal(q.calls[0][1].audience_type,"qa");assert.equal(q.calls[2][0],"config");assert.equal(q.scripts.length,1);assert.match(q.document.cookie,/SameSite=Lax; Secure/);
   for(const host of ["localhost","127.0.0.1","recoscope-preview.vercel.app"]){const r=run(host,"?rs_traffic=qa");assert.equal(r.calls.length,0);assert.equal(r.scripts.length,0);}
   assert.equal(run("www.getrecoscope.com","","recoscope_audience=staff").calls[0][1].audience_type,"staff");
+});
+
+test("comparison tracking only includes scoped pages, product references, and the real audit URL", () => {
+  const article = "/blog/braun-series-6-vs-panasonic-arc5";
+  const prompt = "/prompts/electric-shaver-under-150-for-sensitive-skin-daily-use-7b25b63c";
+  const listing = "https://www.walmart.com/ip/885604949?private=secret#extra";
+  assert.equal(comparisonKind(article), "article");
+  assert.equal(comparisonKind(prompt), "prompt");
+  assert.equal(comparisonKind("/blog/ai-visibility-audit-for-ecommerce-brands"), "");
+  assert.equal(comparisonKind("/prompts"), "");
+  assert.deepEqual(comparisonClick(article, listing), {
+    event: "comparison_product_click", params: { ui_element: "walmart_braun_6072cc" },
+  });
+  assert.equal(comparisonClick("/tracker/electric-shavers", listing), null);
+  assert.equal(comparisonClick(prompt, "https://www.amazon.com/dp/example"), null);
+  assert.equal(comparisonClick(prompt, "https://unknown.example/audit"), null);
+  assert.deepEqual(comparisonClick(prompt, "/audit?source=research&private=secret", "nav_audit"), {
+    event: "comparison_audit_click", params: { ui_element: "nav_audit", destination_path: "/audit" },
+  });
+});
+
+test("audit arrival recognizes a direct comparison referrer without counting reloads or unknown visits", () => {
+  const prompt = "/prompts/electric-shaver-under-150-for-sensitive-skin-daily-use-7b25b63c";
+  const expected = { ui_element: `from_${prompt}`, destination_path: "/audit" };
+  assert.deepEqual(comparisonAuditArrival("/audit", prompt, "", "navigate"), expected);
+  const referrer = `https://www.getrecoscope.com${prompt}?private=secret`;
+  assert.deepEqual(comparisonAuditArrival("/audit", "", referrer, "navigate"), expected);
+  assert.equal(comparisonAuditArrival("/audit", "", referrer, "reload"), null);
+  assert.equal(comparisonAuditArrival("/audit", "", referrer, "back_forward"), null);
+  assert.equal(comparisonAuditArrival("/audit", "/", referrer, "navigate"), null);
+  assert.equal(comparisonAuditArrival("/audit", "", "https://other.example" + prompt, "navigate"), null);
 });
