@@ -6,6 +6,7 @@ import {
   reportUrl,
   canonicalUrl,
   articleSchemaData,
+  articleTimestamp,
   jsonLd,
 } from "../seo.mjs";
 
@@ -53,12 +54,12 @@ test("article dates and named authors share the site identity; organization byli
     headline: "Report",
     description: "Evidence",
     datePublished: new Date("2026-10-27T00:00:00Z"),
-    dateModified: "2026-10-28",
+    dateModified: "2026-10-28T10:00:00-05:00",
     url: reportUrl("protein-powder", "2026-10-B"),
   };
   const named = articleSchemaData({ ...props, authorName: "Robert Hu" });
   assert.equal(named.datePublished, "2026-10-27T00:00:00.000Z");
-  assert.equal(named.dateModified, "2026-10-28");
+  assert.equal(named.dateModified, "2026-10-28T15:00:00.000Z");
   assert.equal(named.author["@type"], "Person");
   assert.equal(
     named.author["@id"],
@@ -69,10 +70,38 @@ test("article dates and named authors share the site identity; organization byli
     named.publisher["@id"],
     "https://www.getrecoscope.com/#organization",
   );
-  assert.equal(
-    articleSchemaData({ ...props, dateModified: "2026-10-01" }).dateModified,
-    props.datePublished.toISOString(),
-  );
+  assert.ok(!("dateModified" in articleSchemaData({
+    ...props, dateModified: "2026-10-01T00:00:00Z",
+  })));
+});
+
+test("article schema keeps known collection days separate from verified publication timestamps", () => {
+  const url = reportUrl("protein-powder", "2026-10-B");
+  for (const value of ["2026-10-27", "2026-10-27T10:11:12", "", undefined]) {
+    assert.equal(articleTimestamp(value), undefined);
+  }
+  assert.equal(articleTimestamp("2026-10-27 18:20:16.638+00"), "2026-10-27T18:20:16.638Z");
+  const snapshot = articleSchemaData({
+    headline: "Report", description: "Captured answers", url,
+    collectionDate: new Date("2026-10-27T00:00:00Z"),
+    datePublished: "2026-10-27",
+    dateModified: "2026-10-29T11:22:33-05:00",
+  });
+  assert.equal(snapshot.temporalCoverage, "2026-10-27");
+  assert.ok(!("datePublished" in snapshot));
+  assert.ok(!("image" in snapshot));
+  assert.equal(snapshot.dateModified, "2026-10-29T16:22:33.000Z");
+});
+
+test("article schema publishes canonical, deduplicated URLs for visible editorial images", () => {
+  const page = {
+    headline: "Comparison", description: "Captured answers",
+    url: canonicalUrl("/blog/comparison"), authorName: "Robert Hu",
+  };
+  assert.deepEqual(articleSchemaData({
+    ...page, imagePaths: ["/blog-media/a.webp", "/blog-media/b.webp", "/blog-media/a.webp"],
+  }).image, [canonicalUrl("/blog-media/a.webp"), canonicalUrl("/blog-media/b.webp")]);
+  assert.throws(() => articleSchemaData({ ...page, imagePaths: ["//example.com/a.webp"] }));
 });
 
 test("JSON-LD containing captured text cannot terminate its script element", () => {
