@@ -1,4 +1,4 @@
-import { socialImage } from "@/lib/social-image.mjs";
+import { articleSocialImage, AUDIT_GUIDE_SLUG } from "@/lib/social-image.mjs";
 import { articleTimestamp } from "@/lib/seo.mjs";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -39,12 +39,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) return { title: "Not Found" };
+  const image = articleSocialImage(post.slug);
   return {
     title: post.title,
     description: post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
-      images: [socialImage()],
+      images: [image],
       title: post.title,
       description: post.excerpt,
       type: "article",
@@ -52,6 +53,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       modifiedTime: articleTimestamp(post.modified_at ?? post.modified_date),
       authors: [post.author],
     },
+    ...(post.slug === AUDIT_GUIDE_SLUG && {
+      twitter: {
+        card: "summary_large_image",
+        site: "@recoscope",
+        title: post.title,
+        description: post.excerpt,
+        images: [image],
+      },
+    }),
   };
 }
 
