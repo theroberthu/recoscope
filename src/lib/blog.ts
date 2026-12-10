@@ -9,6 +9,9 @@ export interface BlogPost {
   title: string;
   publish_date: string;
   modified_date?: string;
+  /** Verified first public deployment and material update, including timezone. */
+  published_at?: string;
+  modified_at?: string;
   excerpt: string;
   author: string;
   tags: string[];
@@ -44,6 +47,8 @@ export function getAllPosts(): BlogPost[] {
         title: data.title ?? "Untitled",
         publish_date: data.publish_date ?? "",
         modified_date: data.modified_date,
+        published_at: data.published_at,
+        modified_at: data.modified_at,
         excerpt: data.excerpt ?? "",
         author: data.author ?? "RecoScope",
         tags: data.tags ?? [],
