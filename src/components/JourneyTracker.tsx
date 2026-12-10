@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
-import { auditMeasurement, trackEvent } from "@/lib/analytics";
-import { readAudience, safePath } from "@/lib/journey.mjs";
+import { auditMeasurement, recordAuditEntry, trackEvent } from "@/lib/analytics";
+import { comparisonAuditArrival, comparisonClick, comparisonKind, readAudience, safePath } from "@/lib/journey.mjs";
 
 export function JourneyTracker() {
   const pathname = usePathname();
@@ -13,10 +13,43 @@ export function JourneyTracker() {
     setAudience(readAudience(document.cookie));
     const page = safePath(location.href);
     if (page === lastPage.current) return;
+    const previous = lastPage.current;
     lastPage.current = page;
     auditMeasurement();
     trackEvent("journey_page_view", { destination_path: page });
+    const kind = comparisonKind(page);
+    if (kind) trackEvent("comparison_page_view", { ui_element: kind, destination_path: page });
+    const navigation = performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
+    const arrival = comparisonAuditArrival(page, previous, document.referrer, navigation?.type);
+    if (arrival) trackEvent("comparison_audit_arrival", arrival);
   }, [pathname, search]);
+
+  useEffect(() => {
+    if (!comparisonKind(pathname) || location.hostname !== "www.getrecoscope.com") return;
+    function onLink(event: MouseEvent) {
+      if ((event.type === "auxclick" ? event.button !== 1 : event.button !== 0) ||
+          event.defaultPrevented || !(event.target instanceof Element)) return;
+      const anchor = event.target.closest<HTMLAnchorElement>("a[href]");
+      if (!anchor) return;
+      const placement = anchor.dataset.journeyElement;
+      const action = comparisonClick(location.href, anchor.href, placement);
+      if (!action) return;
+      // Already tracked CTAs record their own placement. Give plain audit
+      // links the same first-party form context without duplicating CTA events.
+      if (action.event === "comparison_audit_click" && !placement &&
+          event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey &&
+          !event.altKey && (!anchor.target || anchor.target === "_self")) {
+        recordAuditEntry(action.params.ui_element);
+      }
+      trackEvent(action.event, action.params);
+    }
+    document.addEventListener("click", onLink);
+    document.addEventListener("auxclick", onLink);
+    return () => {
+      document.removeEventListener("click", onLink);
+      document.removeEventListener("auxclick", onLink);
+    };
+  }, [pathname]);
 
   useEffect(() => {
     if (pathname !== "/" || !window.IntersectionObserver) return;
