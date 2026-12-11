@@ -2681,7 +2681,49 @@ export const standingDesksDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer];
+export const skincareDecemberBExplainer = {
+  "id": "skincare-2026-12-b-what-the-price-includes",
+  "approved": true,
+  "approvedSha256": "26eff866c2e4693ea16b8b8d3d94945a0571ddd43aa6c8cc74b629231c6086e3",
+  "category": "skincare",
+  "runId": 225,
+  "period": "2026-12-B",
+  "collected": "2026-12-11",
+  "collectedLabel": "December 11, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "When a $45 skincare routine leaves out sunscreen",
+  "duration": "38-second brief",
+  "src": "/tracker-media/skincare/2026-12-b/skincare-explainer.mp4",
+  "poster": "/tracker-media/skincare/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/skincare/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "CeraVe appeared in all 12 usable answers and ranked first in three of four comparisons. La Roche-Posay appeared in nine and took the other first place. That first-place split also appeared on December 1.",
+    "ChatGPT’s $40.27 example and Gemini’s approximately $44 cart included sunscreen. Claude’s roughly $45 subtotal included cleanser, moisturizer and serum. Claude suggested sunscreen separately without pricing it. These are captured prices, not verified checkout totals.",
+    "On your product page, show the products and sizes in the starter kit, the total for the set, and what costs extra."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for skincare? CeraVe led the comparisons."
+    },
+    {
+      "text": "But under fifty dollars, the totals weren’t for the same routine."
+    },
+    {
+      "text": "ChatGPT’s forty-dollar example included sunscreen. Gemini’s forty-four-dollar cart included sunscreen and a serum. Claude’s forty-five-dollar subtotal included a serum but no sunscreen. It suggested sunscreen separately without pricing it."
+    },
+    {
+      "text": "If you sell skincare, show exactly what’s in the starter routine and give the whole kit one price. Label anything extra."
+    },
+    {
+      "text": "These are quoted prices, not verified checkout totals."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
