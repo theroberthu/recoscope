@@ -2723,7 +2723,49 @@ export const skincareDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer];
+export const airPurifiersDecemberBExplainer = {
+  "id": "air-purifiers-2026-12-b-same-model-different-room-sizes",
+  "approved": true,
+  "approvedSha256": "5ecee0de92c1ed7d6e66567ae234f3b69c5931042a62b0e3a10b17f8b9f33fae",
+  "category": "air-purifiers",
+  "runId": 226,
+  "period": "2026-12-B",
+  "collected": "2026-12-12",
+  "collectedLabel": "December 12, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "One air purifier model family. Three coverage claims.",
+  "duration": "36-second brief",
+  "src": "/tracker-media/air-purifiers/2026-12-b/air-purifiers-explainer.mp4",
+  "poster": "/tracker-media/air-purifiers/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/air-purifiers/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "Levoit appeared in all 12 usable answers. Coway appeared in 11. In the comparison, ChatGPT and Perplexity ranked Levoit first. Claude and Gemini ranked Coway first.",
+    "For the under-$300 prompt, Gemini quoted about 360 sq. ft., ChatGPT about 380 sq. ft., and Claude 1,875 sq. ft. for the Levoit Vital 200S model family. The answers did not establish that those figures use the same air-change rate. These were not RecoScope measurements or verified product claims.",
+    "Show air changes per hour beside every coverage claim for the exact model. Check that retailer listings use the same figure and test conditions."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for air purifiers? Levoit and Coway split the vote, two each."
+    },
+    {
+      "text": "But ask what fits under three hundred dollars, and look what happens to one Levoit model family."
+    },
+    {
+      "text": "For the Vital two hundred S, Gemini said about three hundred sixty square feet. ChatGPT said about three hundred eighty. Claude cited eighteen hundred seventy-five."
+    },
+    {
+      "text": "That’s not a RecoScope measurement. And the answers didn’t establish the same air-change rate."
+    },
+    {
+      "text": "If you sell air purifiers, put the air changes per hour right next to the coverage figure. Then check that your retailers show the same number for the same model."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
