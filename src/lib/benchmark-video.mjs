@@ -2810,7 +2810,52 @@ export const humidifiersDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer];
+export const spaceHeatersDecemberBExplainer = {
+  "id": "space-heaters-2026-12-b-four-first-choices",
+  "approved": true,
+  "approvedSha256": "17e2bc862d39c585869c8f5e4a7bffeb174fa8267ca27e3370bd030315a39fc4",
+  "category": "space-heaters",
+  "runId": 228,
+  "period": "2026-12-B",
+  "collected": "2026-12-13",
+  "collectedLabel": "December 13, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Four assistants. Four first choices for space heaters.",
+  "duration": "41-second brief",
+  "src": "/tracker-media/space-heaters/2026-12-b/space-heaters-explainer.mp4",
+  "poster": "/tracker-media/space-heaters/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/space-heaters/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "ChatGPT ranked De’Longhi first, Claude ranked Vornado first, Gemini ranked Dreo first, and Perplexity ranked Dyson first for the same quiet 200-square-foot home office.",
+    "Dreo and Vornado tied for visibility at 11 of 12 usable answers. All four answers to the under-$100 prompt mentioned Dreo, but Gemini highlighted the Solaris Slim H3 and Perplexity picked the Whole Room Heater 714.",
+    "On the product page and retailer listing, put the full model name and heat setting next to the noise rating. Captured answers are not product tests, safety ratings, or verified prices."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for a quiet office space heater?"
+    },
+    {
+      "text": "Four assistants picked four different brands."
+    },
+    {
+      "text": "ChatGPT picked De'Longhi. Claude picked Vornado. Gemini picked Dreo. Perplexity picked Dyson."
+    },
+    {
+      "text": "Dreo and Vornado still tied on visibility, each appearing in eleven of twelve answers."
+    },
+    {
+      "text": "Even under a hundred dollars, the Dreo model changed. Gemini highlighted the Solaris Slim H3. Perplexity picked the Whole Room Heater 714."
+    },
+    {
+      "text": "If you sell heaters, put the full model name and the heat setting right beside any noise rating. A brand name alone doesn't tell the shopper which heater was measured."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
