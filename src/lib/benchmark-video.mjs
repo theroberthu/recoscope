@@ -2765,7 +2765,52 @@ export const airPurifiersDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer];
+export const humidifiersDecemberBExplainer = {
+  "id": "humidifiers-2026-12-b-same-brand-different-model",
+  "approved": true,
+  "approvedSha256": "d1441c05c56544fba71f045d8f424341e6ac5302bfa9c8846ee8185918835c47",
+  "category": "humidifiers",
+  "runId": 227,
+  "period": "2026-12-B",
+  "collected": "2026-12-13",
+  "collectedLabel": "December 13, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "The $100 prompt changed which Levoit humidifier ChatGPT picked",
+  "duration": "39-second brief",
+  "src": "/tracker-media/humidifiers/2026-12-b/humidifiers-explainer.mp4",
+  "poster": "/tracker-media/humidifiers/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/humidifiers/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "Levoit appeared in all 12 usable answers and topped two of three recorded brand rankings. Gemini ranked Dreo first. Claude ranked individual humidifiers rather than brands.",
+    "In its brand comparison, ChatGPT highlighted the Levoit Superior Studio Smart evaporative humidifier at a quoted $118.99. In the under-$100 prompt, it picked the Levoit Classic 300S ultrasonic humidifier at a quoted $69.99. These were captured listings, not verified checkout totals.",
+    "For each model, show the exact model name, how to clean the tank and whether it uses a wick next to the price."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for bedroom humidifiers? Levoit led two of three brand rankings."
+    },
+    {
+      "text": "Then we asked for a model under a hundred dollars. Watch what changed in ChatGPT’s answer."
+    },
+    {
+      "text": "In the comparison, it highlighted the Superior Studio Smart at about a hundred nineteen dollars. That’s an evaporative model."
+    },
+    {
+      "text": "Under a hundred, it picked the ultrasonic Classic three hundred S at about seventy dollars."
+    },
+    {
+      "text": "Same brand, different machine. If you sell both, put the exact model, tank cleaning steps, and whether it uses a wick beside the price."
+    },
+    {
+      "text": "These are quoted listings, not verified checkout totals."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
