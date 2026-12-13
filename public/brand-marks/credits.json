@@ -211,6 +211,13 @@
       "image_url": "https://www.dreametech.com/cdn/shop/files/LOGO_B_140x.svg?v=1693556992",
       "retrieved_on": "2026-11-22",
       "method": "Official Dreame header wordmark reused from the November 22 benchmark brief."
+    },
+    {
+      "file": "vornado.png",
+      "source_page": "https://vornado.com/",
+      "image_url": "https://vornado.com/cdn/shop/files/v-logo-white-text.png?v=1764882802",
+      "retrieved_on": "2026-12-13",
+      "method": "Official Vornado header wordmark placed unchanged on a charcoal inset for contrast on the light homepage surface."
     }
   ]
 }
