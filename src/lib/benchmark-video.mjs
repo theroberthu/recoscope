@@ -2855,7 +2855,43 @@ export const spaceHeatersDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer];
+export const dogFoodDecemberBExplainer = {
+  "id": "dog-food-2026-12-b-first-until-budget",
+  "approved": true,
+  "approvedSha256": "d3ad7d5ab7cf60018b87df87a7c11634902f92bbefe51cff798f95cef0390115",
+  "category": "dog-food",
+  "runId": 229,
+  "period": "2026-12-B",
+  "collected": "2026-12-14",
+  "collectedLabel": "December 14, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "What did AI rank first for dog food?",
+  "duration": "42-second brief",
+  "src": "/tracker-media/dog-food/2026-12-b/dog-food-explainer.mp4",
+  "poster": "/tracker-media/dog-food/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/dog-food/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "Purina Pro Plan ranked first in all four comparative answers and appeared in 11 of 12 usable answers. Perplexity’s ranking cited an earlier RecoScope page.",
+    "ChatGPT’s comparison listed a 34-pound Purina Pro Plan Large Breed Chicken and Rice bag at $77.48. With a $70 cap, ChatGPT picked Purina ONE SmartBlend Chicken and Rice and listed a 40-pound bag at $59.00. Three of four budget answers named Pro Plan. These are captured prices, not verified offers.",
+    "If you sell pet food, rerun the shopper question with a price cap. Check whether the formula, bag weight and price match across your listings. Captured answers are not nutrition advice or product tests."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for dog food? Purina Pro Plan. All four assistants put it first. But give the same shopper a seventy-dollar limit, and one answer drops it entirely."
+    },
+    {
+      "text": "On December fourteenth, Pro Plan appeared in eleven of twelve answers. ChatGPT listed a thirty-four-pound Pro Plan bag at seventy-seven dollars and forty-eight cents in its comparison. Under seventy dollars, it picked Purina ONE instead, listing a forty-pound bag at fifty-nine dollars. Those are prices the answers showed, not verified offers."
+    },
+    {
+      "text": "If you sell pet food, test the budget version of your best-performing prompt. Then check that the formula, bag weight, and price match across your listings."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
