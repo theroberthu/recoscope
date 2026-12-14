@@ -2891,7 +2891,43 @@ export const dogFoodDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer];
+export const officeChairsDecemberBExplainer = {
+  "id": "office-chairs-2026-12-b-steelcase-vs-budget",
+  "approved": true,
+  "approvedSha256": "2ac192dd15e787a499ccea79f373ac7cc2cb04ac05ea560c4d6508d64bd94c5f",
+  "category": "office-chairs",
+  "runId": 230,
+  "period": "2026-12-B",
+  "collected": "2026-12-14",
+  "collectedLabel": "December 14, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Steelcase ranked first. Branch stayed in every budget answer.",
+  "duration": "41-second brief",
+  "src": "/tracker-media/office-chairs/2026-12-b/office-chairs-explainer.mp4",
+  "poster": "/tracker-media/office-chairs/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/office-chairs/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "Steelcase went from first in three of four rankings on December 4 to first in all four on December 14. Claude switched from Herman Miller to Steelcase. Steelcase led overall visibility at 11 of 12 answers, ahead of Branch at 10 of 12.",
+    "The Branch Ergonomic Chair appeared in all four under-$400 answers on both dates. Steelcase rose from one budget mention to three: Claude cited the Series 1 on sale, Gemini named used or refurbished Leap V2 and Amia models, and Perplexity explicitly quoted a Series 1 above the cap at about $415.",
+    "A budget mention is not the same as an independently verified offer under $400. For chair listings, make the model, condition, price and warranty clear. These snapshots describe AI answers, not back-pain relief or product tests."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for office chairs? Steelcase. Three assistants picked it last time. This time, all four did."
+    },
+    {
+      "text": "But with a four-hundred-dollar cap, all four answers still named the Branch Ergonomic Chair. Steelcase showed up in three budget answers, up from one. The details matter. Claude suggested a Series One on sale. Gemini named used or refurbished models. Perplexity quoted a Series One at about four hundred fifteen dollars, above the cap. Those prices weren't verified."
+    },
+    {
+      "text": "If you sell office chairs, test the budget question separately. Make the exact model, condition, price, and warranty clear on each listing."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
