@@ -2927,7 +2927,46 @@ export const officeChairsDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer];
+export const runningShoesDecemberBExplainer = {
+  "id": "running-shoes-2026-12-b-same-mentions-different-picks",
+  "approved": true,
+  "approvedSha256": "4a431e99a1b5a0f5906561d4a0f05cb91889807fa0f328919265040464d03945",
+  "category": "running-shoes",
+  "runId": 231,
+  "period": "2026-12-B",
+  "collected": "2026-12-15",
+  "collectedLabel": "December 15, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "ASICS and Brooks tied on mentions. What changed under $150?",
+  "duration": "44-second brief",
+  "src": "/tracker-media/running-shoes/2026-12-b/running-shoes-explainer.mp4",
+  "poster": "/tracker-media/running-shoes/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/running-shoes/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "ASICS and Brooks appeared in all 12 answers. On December 15, ChatGPT, Gemini and Perplexity ranked ASICS first, and Claude ranked Brooks first. On December 5, those same three ranked ASICS first, while Claude returned tiers.",
+    "Three under-$150 answers named the Brooks Ghost 18 around $150. Gemini suggested the Ghost 17 or Glycerin 23 on sale. ChatGPT cited $110 for the ASICS Gel-Cumulus 28. Perplexity quoted $145 for the same model.",
+    "For footwear listings, show which generation, size and width qualify for the price. Prices in the benchmark are captured estimates and listings. They were not independently verified."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for running shoes? ASICS took three first places. Brooks took one. Both appeared in all twelve answers."
+    },
+    {
+      "text": "Last time, ASICS got all three ranked votes. Claude used tiers then. This time it ranked Brooks first."
+    },
+    {
+      "text": "The hundred-fifty-dollar question adds a twist. Three assistants named the Brooks Ghost eighteen at roughly a hundred fifty dollars. Gemini pointed to the older Ghost seventeen or a discounted Glycerin twenty-three. Two answers named the same ASICS Gel Cumulus twenty-eight but quoted a hundred ten and a hundred forty-five dollars. We didn't verify those prices."
+    },
+    {
+      "text": "If you sell running shoes, check whether the exact generation, size, and width qualify for the price a shopper sees."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ]
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
