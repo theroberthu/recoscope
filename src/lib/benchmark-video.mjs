@@ -3002,7 +3002,43 @@ export const robotVacuumsDecemberBExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer];
+export const electricShaversDecemberBExplainer = {
+  "id": "electric-shavers-2026-12-b-same-brand-different-model",
+  "approved": true,
+  "category": "electric-shavers",
+  "runId": 233,
+  "period": "2026-12-B",
+  "collected": "2026-12-16",
+  "collectedLabel": "December 16, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Braun ranked first. Which model did AI pick under $150?",
+  "duration": "26-second brief",
+  "src": "/tracker-media/electric-shavers/2026-12-b/electric-shavers-explainer.mp4",
+  "poster": "/tracker-media/electric-shavers/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/electric-shavers/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "Braun and Philips Norelco appeared in all 12 usable answers. Braun placed first in every explicit brand comparison, as it did on December 7. Claude ranked individual models and put the Panasonic Arc5 first among models.",
+    "In the separate $150 budget prompt, ChatGPT led with the Braun Series 6 6120s at a quoted $79.97. Gemini picked the Braun Series 7 7120s as its best overall foil option at an estimated $130–$150.",
+    "For a listing or retailer feed, check the exact model number, bundle contents and current price. The benchmark records captured recommendations and quoted prices."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for electric shavers? Braun led all three brand rankings. Claude ranked specific models instead."
+    },
+    {
+      "text": "Under $150, the answers split. [On screen: ChatGPT named Braun Series 6 6120s at a quoted $79.97. Gemini named Braun Series 7 7120s at an estimated $130–$150. The prices were not independently verified.]"
+    },
+    {
+      "text": "If you sell electric shavers, compare the product page with the retailer feed. Do both show the same model number, what comes in the box, and the current price?"
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "ffc7ee0973c8c91b1bd6d62aff99cef79a133fda5ca00da3d384552fd35909b7"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
