@@ -3074,7 +3074,43 @@ export const wirelessEarbudsDecemberBExplainer = {
   "approvedSha256": "6c8aaa5d3ad524eda5cc74f8872497f439d05f9327ad7c171c4e6d3f23ac9851"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer];
+export const proteinPowderDecemberBExplainer = {
+  "id": "protein-powder-2026-12-b-package-details",
+  "approved": true,
+  "category": "protein-powder",
+  "runId": 235,
+  "period": "2026-12-B",
+  "collected": "2026-12-18",
+  "collectedLabel": "December 18, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Two brands led AI protein rankings. What changed under $50?",
+  "duration": "25-second brief",
+  "src": "/tracker-media/protein-powder/2026-12-b/protein-powder-explainer.mp4",
+  "poster": "/tracker-media/protein-powder/2026-12-b/explainer-poster.png",
+  "captions": "/tracker-media/protein-powder/2026-12-b/explainer.en.vtt",
+  "summary": [
+    "Transparent Labs Grass-Fed Whey Isolate ranked first for ChatGPT and Gemini; Claude ranked Optimum Nutrition Gold Standard Whey first. Perplexity declined to give its own definitive ranking. Optimum Nutrition appeared in 10/12 usable answers and Transparent Labs in nine.",
+    "In all four under-$50 answers, Optimum Nutrition Gold Standard Whey appeared; Dymatize ISO100 appeared in three. Claude quoted roughly $30–45 for a 2 lb Gold Standard tub, while ChatGPT and Perplexity quoted $49.97 for 20 servings of ISO100.",
+    "Check the exact formula, package size, serving count and price per serving across product pages and retailer listings. Manufacturer packaging images identify the named products; flavor and packaging are illustrative. Prices, nutrition and testing claims were not independently verified."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for protein powder? [On screen: Transparent Labs Grass-Fed Whey Isolate ranked first twice in three explicit comparisons. Optimum Nutrition Gold Standard Whey ranked first once. Perplexity supplied no own ranking.] Here’s what tipped each pick, and what to show on your product page."
+    },
+    {
+      "text": "That’s the difference between winning a ranking and staying in the running when the shopper adds a budget. [On screen: Gold Standard Whey appeared in all four budget answers; ISO100 appeared in three. Claude quoted $30–45 for a 2 lb Gold Standard tub; ChatGPT and Perplexity quoted $49.97 for 20 servings of ISO100. Prices unverified; packaging illustrative.]"
+    },
+    {
+      "text": "If you sell protein powder, make the tub size and serving count easy to find. Then check that your retailers show the same numbers for the same product."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "e27a7b1f1f1931751894ebc66a4a5f11de55773d0c6aae654ee43ed3edc0ab71"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
