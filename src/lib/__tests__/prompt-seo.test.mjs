@@ -65,7 +65,7 @@ test("comparison search descriptions offer a concrete reason to click without a 
   assert.doesNotMatch(text, /best products|top recommended|guaranteed/);
 });
 
-test("evidence-led search copy applies only to the two exact prompt identities", () => {
+test("evidence-led search copy applies only to exact prompt identities", () => {
   const shaver = promptSearchSummary(promptToSlug("Electric shaver under $150 for sensitive skin daily use?"));
   assert.match(shaver.title, /Under \$150 for Sensitive Skin/);
   assert.equal(shaver.snapshotDate, "2026-05-30");
@@ -87,6 +87,24 @@ test("evidence-led search copy applies only to the two exact prompt identities",
   assert.equal(earbuds.snapshotDate, "2026-05-25");
   assert.ok(!("modelPicks" in earbuds));
 
-  assert.equal(promptSearchSummary("compare-top-brands-and-rank-them-6537e966"), undefined);
+  const alternatives = promptSearchSummary("compare-top-brands-and-rank-them-6537e966");
+  assert.equal(alternatives.snapshotDate, "2026-05-23");
+  assert.match(alternatives.title, /Alternatives to Braun Electric Shavers/);
+  assert.match(alternatives.description, /Panasonic ranked first in 3 of 4/);
+  assert.match(alternatives.intro, /Claude, Gemini and Perplexity ranked Panasonic first/);
+  assert.match(alternatives.intro, /Philips Norelco appeared in all four/);
+  assert.equal(promptSearchSummary("office-chairs-compare-top-brands-and-rank-them-6537e966"), undefined);
+
+  const developers = promptSearchSummary("software-developer-in-austin-tx-who-bikes-to-work-and-works--040a9a08");
+  assert.equal(developers.snapshotDate, "2026-04-14");
+  assert.match(developers.title, /Best Earbuds for Developers/);
+  assert.match(developers.description, /Sony ranked first in 2 of 4/);
+  assert.match(developers.intro, /Gemini ranked Shokz first/);
+  assert.match(developers.limitation, /not independently tested/);
+  for (const summary of [alternatives, developers]) {
+    assert.ok(summary.title.length <= 60);
+    assert.ok(summary.description.length <= 160);
+  }
+  assert.equal(promptSearchSummary(categoryPromptSlug("Compare top brands and rank them", "running-shoes")), undefined);
   assert.equal(promptSearchSummary("i-am-a-38-year-old-man-in-the-usa-daily-commuter-who-shaves--fe817e54"), undefined);
 });
