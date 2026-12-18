@@ -3110,7 +3110,46 @@ export const proteinPowderDecemberBExplainer = {
   "approvedSha256": "e27a7b1f1f1931751894ebc66a4a5f11de55773d0c6aae654ee43ed3edc0ab71"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer];
+export const standingDesksDecemberCExplainer = {
+  "id": "standing-desks-2026-12-c-what-price-includes",
+  "approved": true,
+  "category": "standing-desks",
+  "runId": 236,
+  "period": "2026-12-C",
+  "collected": "2026-12-18",
+  "collectedLabel": "December 18, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "UPLIFT ranked first. What does $599 buy?",
+  "duration": "28-second brief",
+  "src": "/tracker-media/standing-desks/2026-12-c/standing-desks-explainer.mp4",
+  "poster": "/tracker-media/standing-desks/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/standing-desks/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "UPLIFT ranked first in all four explicit comparative answers. FlexiSpot appeared in all 12 usable answers and UPLIFT in 11. Perplexity cited five earlier RecoScope reports; its ranking is source-dependent and does not independently confirm previous results.",
+    "The under-$600 prompt mentioned FlexiSpot in all four answers and UPLIFT in three. Claude quoted about $599 for the UPLIFT V2/V3 without clear desktop inclusion. Gemini said the V3 often exceeds $600 fully configured. Perplexity said the $599 starting price may cover only the frame, with a $100–$200 top added. Prices and configuration contents were not independently verified.",
+    "Check the exact model, desktop size, included components and total price on product and retailer pages. Manufacturer product photos illustrate named models."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for standing desks? UPLIFT. All four comparisons put it first. [On screen: Perplexity cited five prior RecoScope reports. Source-dependent comparison.]"
+    },
+    {
+      "text": "But ask for a desk under $600, and that same brand gets three very different price stories. [On screen: Claude V2/V3 about $599, desktop inclusion unclear. Gemini UPLIFT V3 often over $600 with full desktop. Perplexity V2/V3 from $599, top may add $100–$200. Captured prices; offers unverified.]"
+    },
+    {
+      "text": "That’s the difference between winning a ranking and staying in the running when the shopper adds a budget. [On screen: FlexiSpot appeared in all four budget answers, UPLIFT in three. Manufacturer reference photo depicts E7 Pro.]"
+    },
+    {
+      "text": "If you sell desks, put the total price next to the exact size and tell shoppers whether the top is included. Do the same on your retailer listings."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "26650750841494d0c65ea7c2432322b05328c207d4b99bed299b86b452cea354"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
