@@ -141,6 +141,24 @@ export function promptToDescription(promptText: string, categoryName: string): s
 }
 
 const promptSearchSummaries = {
+  "compare-top-brands-and-rank-them-6537e966": {
+    title: "Alternatives to Braun Electric Shavers: AI Rankings",
+    description: "Panasonic ranked first in 3 of 4 AI shaver answers. Philips Norelco appeared in all four. Compare five brands in our May 2026 benchmark.",
+    result: "Panasonic led three of four rankings",
+    intro: "Claude, Gemini and Perplexity ranked Panasonic first. ChatGPT ranked Braun first. Philips Norelco appeared in all four answers and in every recorded top three, while Remington and Wahl each appeared twice.",
+    limitation: "This May 23 snapshot captures a general electric shaver brand comparison. Product performance, model suitability and current pricing require independent verification.",
+    snapshotDate: "2026-05-23",
+    latestLabel: "See the latest electric shaver benchmark",
+  },
+  "software-developer-in-austin-tx-who-bikes-to-work-and-works--040a9a08": {
+    title: "Best Earbuds for Developers: Sony, Apple & Shokz",
+    description: "Sony ranked first in 2 of 4 AI answers for a software developer who bikes to work and trains. Apple and Shokz each led once. See April 2026 results.",
+    result: "Sony led twice, Apple and Shokz each led once",
+    intro: "We asked four assistants to rank wireless earbud brands for a 28-year-old software developer in Austin who bikes to work and works out regularly. Claude and Perplexity ranked Sony first, ChatGPT ranked Apple first, and Gemini ranked Shokz first. Sony and Apple appeared in all four answers.",
+    limitation: "This April 14 snapshot reflects one active commuter’s routine. Fit, sound quality, product features and current prices were not independently tested.",
+    snapshotDate: "2026-04-14",
+    latestLabel: "See the latest wireless earbud benchmark",
+  },
   "electric-shaver-under-150-for-sensitive-skin-daily-use-7b25b63c": {
     title: "Electric Shavers Under $150 for Sensitive Skin: AI Picks",
     description: "See the Braun 6072cc, Braun 7127cs and Panasonic ES-LT67-A in four AI answers to an under-$150 shaver question. Kit details and unverified price quotes.",
