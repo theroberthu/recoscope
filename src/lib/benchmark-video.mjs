@@ -3149,7 +3149,43 @@ export const standingDesksDecemberCExplainer = {
   "approvedSha256": "26650750841494d0c65ea7c2432322b05328c207d4b99bed299b86b452cea354"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer];
+export const skincareDecemberCExplainer = {
+  "id": "skincare-2026-12-c-upfront-basket-price",
+  "approved": true,
+  "category": "skincare",
+  "runId": 237,
+  "period": "2026-12-C",
+  "collected": "2026-12-19",
+  "collectedLabel": "December 19, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "CeraVe led AI rankings. What did the $50 basket cost?",
+  "duration": "27-second brief",
+  "src": "/tracker-media/skincare/2026-12-c/skincare-explainer.mp4",
+  "poster": "/tracker-media/skincare/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/skincare/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "CeraVe ranked first in three of four explicit comparative answers. Gemini ranked La Roche-Posay first. CeraVe appeared in 9/12 usable answers; La Roche-Posay and The Ordinary each appeared in 7/12. Two discovery answers suggested routines without naming brands.",
+    "ChatGPT quoted $38.98 before tax for a Cetaphil, The Ordinary and Neutrogena basket. Gemini estimated $35–$48 for three CeraVe products. Claude described a four-product set at about $59 upfront and Perplexity estimated $56–$61 for four items, with both proposing reductions. Prices and configurations were captured claims and were not independently verified.",
+    "For ecommerce teams, show exact products and sizes in a starter routine, its upfront total and optional steps separately. Manufacturer reference photos illustrate products named in Claude’s answer."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for skincare? CeraVe led the comparisons. [On screen: CeraVe 3/4 first places; La Roche-Posay 1/4, matching Dec 11.]"
+    },
+    {
+      "text": "But under $50, the totals weren’t for the same routine. That’s the difference between winning a ranking and staying in the running when the shopper adds a budget. [On screen: ChatGPT $38.98 for three products, CeraVe absent. Gemini $35–$48 estimated for three CeraVe products. Claude about $59 upfront for four items. Perplexity $56–$61 estimated for four items. Reduced sets were suggested.]"
+    },
+    {
+      "text": "If you sell skincare, show exactly what’s in the starter routine and give the whole kit one price. Label anything extra. These are quoted prices, not verified checkout totals. [On screen: CeraVe Foaming Facial Cleanser and The Ordinary Niacinamide 10% + Zinc 1%, two of four products in Claude’s quoted set.]"
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "79f17fb6ae6a41c7f9a606097a148675bc97b4730bc8edf44aea4b435c8f43d6"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
