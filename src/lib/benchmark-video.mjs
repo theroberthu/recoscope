@@ -3185,7 +3185,43 @@ export const skincareDecemberCExplainer = {
   "approvedSha256": "79f17fb6ae6a41c7f9a606097a148675bc97b4730bc8edf44aea4b435c8f43d6"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer];
+export const airPurifiersDecemberCExplainer = {
+  "id": "air-purifiers-2026-12-c-coverage-claims",
+  "approved": true,
+  "category": "air-purifiers",
+  "runId": 238,
+  "period": "2026-12-C",
+  "collected": "2026-12-19",
+  "collectedLabel": "December 19, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Same Coway air purifier. Two AI coverage claims.",
+  "duration": "32-second brief",
+  "src": "/tracker-media/air-purifiers/2026-12-c/air-purifiers-explainer.mp4",
+  "poster": "/tracker-media/air-purifiers/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/air-purifiers/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "In the December 19 under-$300 answers, Claude quoted up to 1,748 square feet in 60 minutes for Coway Airmega Mighty AP-1512HH, while Perplexity quoted about 361 square feet. The answers did not establish comparable coverage test conditions. These captured claims are unverified.",
+    "Coway and Levoit each appeared in all 12 usable answers. Coway ranked first in two of three explicitly ranked comparisons, Levoit in one. Perplexity explicitly provided no verified comparative ranking. Gemini’s signed-out Auto session differed from the previous collection method.",
+    "For ecommerce teams, display the exact model, coverage and corresponding air changes per hour together, with consistent information across retailer listings. The manufacturer photo illustrates the named product."
+  ],
+  "transcript": [
+    {
+      "text": "AI quoted 1,748 and 361 square feet for the same Coway air purifier. In the under-$300 answers, Claude specified 60 minutes. Perplexity gave no comparable test conditions. [On screen: Coway Airmega Mighty AP-1512HH; Claude 1,748 sq ft in 60 min; Perplexity approximately 361 sq ft. Captured claims, coverage unverified.]"
+    },
+    {
+      "text": "Both Coway and Levoit appeared in all 12 answers. Coway took two of three explicit first places. Perplexity did not rank. [On screen: Coway 12/12 mentions, 2/3 first places; Levoit 12/12, 1/3; Gemini signed-out Auto.]"
+    },
+    {
+      "text": "If you sell air purifiers, show the exact model and air changes per hour beside every coverage claim."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "b46d192e95500e0967c3efa934b2b2e8b75e8085cae8ea3779581c42513e6b76"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),

@@ -6,6 +6,8 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
   // First verified public deployment of the reviewed media.
+  "air-purifiers-2026-12-c-coverage-claims": ["2026-12-20T02:16:19.890Z", 31.734],
+  // First verified public deployment of the reviewed media.
   "skincare-2026-12-c-upfront-basket-price": ["2026-12-19T14:39:04.902Z", 27.1],
   // First verified public deployment of the reviewed media.
   "standing-desks-2026-12-c-what-price-includes": ["2026-12-18T23:06:23.394Z", 27.834],
