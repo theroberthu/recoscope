@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { benchmarkExplainers, runningShoesNovemberCExplainer as video } from "../benchmark-video.mjs";
-import { articleSocialImage, AUDIT_GUIDE_SLUG, DEFAULT_SOCIAL_CARD, publicSocialCard, SOCIAL_CARD_SAFE_WIDTH, socialImage } from "../social-image.mjs";
+import { articleSocialImage, AUDIT_GUIDE_SLUG, AI_SEARCH_OPTIMIZATION_SLUG, hasArticleSocialCard, DEFAULT_SOCIAL_CARD, publicSocialCard, SOCIAL_CARD_SAFE_WIDTH, socialImage } from "../social-image.mjs";
 
 const run = { id: 195, category_slug: "running-shoes", period_label: "2026-11-C", run_date: "2026-11-21" };
 
@@ -25,6 +25,19 @@ test("the audit guide has a dedicated share image without accepting arbitrary ar
   assert.equal(publicSocialCard("article", AUDIT_GUIDE_SLUG, [], []).title.replace("\n", " "), "AI visibility audit for ecommerce brands");
   assert.equal(publicSocialCard("article", "unrecognized-article", [], []), null);
   assert.deepEqual(articleSocialImage("unrecognized-article"), socialImage());
+});
+
+test("the ecommerce optimization article has its own dedicated share image", () => {
+  const image = articleSocialImage(AI_SEARCH_OPTIMIZATION_SLUG);
+  const url = new URL(image.url);
+  assert.equal(url.searchParams.get("type"), "article");
+  assert.equal(url.searchParams.get("id"), AI_SEARCH_OPTIMIZATION_SLUG);
+  assert.match(image.alt, /AI search optimization for ecommerce brands/);
+  assert.equal(publicSocialCard("article", AI_SEARCH_OPTIMIZATION_SLUG, [], []).title.replace("\n", " "), "AI search optimization for ecommerce brands");
+  assert.equal(hasArticleSocialCard(AUDIT_GUIDE_SLUG), true);
+  assert.equal(hasArticleSocialCard(AI_SEARCH_OPTIMIZATION_SLUG), true);
+  assert.equal(hasArticleSocialCard("__proto__"), false);
+  assert.equal(publicSocialCard("article", "__proto__", [], []), null);
 });
 
 test("unpublished or mismatched evidence cannot produce a video share card", () => {
