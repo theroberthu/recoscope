@@ -1,4 +1,4 @@
-import { articleSocialImage, AUDIT_GUIDE_SLUG } from "@/lib/social-image.mjs";
+import { articleSocialImage, hasArticleSocialCard } from "@/lib/social-image.mjs";
 import { articleTimestamp } from "@/lib/seo.mjs";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -53,7 +53,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       modifiedTime: articleTimestamp(post.modified_at ?? post.modified_date),
       authors: [post.author],
     },
-    ...(post.slug === AUDIT_GUIDE_SLUG && {
+    ...(hasArticleSocialCard(post.slug) && {
       twitter: {
         card: "summary_large_image",
         site: "@recoscope",
