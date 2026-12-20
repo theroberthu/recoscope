@@ -3221,7 +3221,43 @@ export const airPurifiersDecemberCExplainer = {
   "approvedSha256": "b46d192e95500e0967c3efa934b2b2e8b75e8085cae8ea3779581c42513e6b76"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer];
+export const humidifiersDecemberCExplainer = {
+  "id": "humidifiers-2026-12-c-runtime-claims",
+  "approved": true,
+  "category": "humidifiers",
+  "runId": 239,
+  "period": "2026-12-C",
+  "collected": "2026-12-20",
+  "collectedLabel": "December 20, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Same Levoit humidifier. Two AI runtime claims.",
+  "duration": "30-second brief",
+  "src": "/tracker-media/humidifiers/2026-12-c/humidifiers-explainer.mp4",
+  "poster": "/tracker-media/humidifiers/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/humidifiers/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "The December 20 benchmark captured two different runtime claims for the Levoit Classic 300S. ChatGPT's comparative answer quoted nearly 40 hours at maximum setting; Perplexity's discovery answer quoted about 20 hours at top output. ChatGPT separately quoted up to 60 hours on low in its under-$100 answer. The claims do not establish comparable test conditions and remain unverified.",
+    "Levoit appeared in 11 of 12 usable answers and Dreo in 10, including all four under-$100 answers. Gemini supplied the only explicit brand ranking, putting Levoit first. The other three comparisons ranked specific products or mixed brand and model entries and were unranked at the brand level.",
+    "For ecommerce teams, show the exact model, tank size and runtime at each mist setting together, consistently across retailer listings. Manufacturer imagery illustrates the named model."
+  ],
+  "transcript": [
+    {
+      "text": "AI gave one humidifier two very different runtimes: nearly 40 hours versus about 20. ChatGPT cited nearly 40 hours at maximum setting for the Levoit Classic 300S. Perplexity said about 20 hours at top output."
+    },
+    {
+      "text": "Levoit appeared in 11 of 12 answers. Dreo appeared in 10, including all four budget answers. These runtime claims are unverified."
+    },
+    {
+      "text": "For brand teams, show tank size and runtime at each mist setting together."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "90bfc1a8c2fa0158ae699120cb8a240fb66c9b6a74179bef29290fcadd6c0ee5"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
