@@ -3,6 +3,8 @@ export const SOCIAL_IMAGE_VERSION: string;
 export const SOCIAL_IMAGE_SIZE: { width: number; height: number };
 export const SOCIAL_CARD_SAFE_WIDTH: number;
 export const AUDIT_GUIDE_SLUG: string;
+export const AI_SEARCH_OPTIMIZATION_SLUG: string;
+export function hasArticleSocialCard(slug: string): boolean;
 export const DEFAULT_SOCIAL_CARD: SocialCard;
 type ImageMetadata = { url: string; width: number; height: number; type: string; alt: string };
 export function socialImage(type?: "site" | "article" | "benchmark" | "video", id?: string | number): ImageMetadata;

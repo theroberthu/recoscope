@@ -6,6 +6,7 @@ export const SOCIAL_IMAGE_SIZE = { width: 1200, height: 627 };
 // Keep all meaningful content inside even the central 1:1 crop.
 export const SOCIAL_CARD_SAFE_WIDTH = 590;
 export const AUDIT_GUIDE_SLUG = "ai-visibility-audit-for-ecommerce-brands";
+export const AI_SEARCH_OPTIMIZATION_SLUG = "ai-search-optimization-for-ecommerce";
 export const DEFAULT_SOCIAL_CARD = {
   kicker: "AI visibility research for commerce teams",
   title: "Is AI recommending your competitors?",
@@ -22,28 +23,46 @@ const AUDIT_GUIDE_CARD = {
   video: false,
 };
 
+const AI_SEARCH_OPTIMIZATION_CARD = {
+  kicker: "A practical guide for ecommerce teams",
+  title: "AI search optimization\nfor ecommerce brands",
+  subtitle: "Three product data checks drawn from real AI shopping benchmarks.",
+  context: "Models · Configurations · Pricing",
+  video: false,
+};
+
+const ARTICLE_SOCIAL_CARDS = new Map([
+  [AUDIT_GUIDE_SLUG, AUDIT_GUIDE_CARD],
+  [AI_SEARCH_OPTIMIZATION_SLUG, AI_SEARCH_OPTIMIZATION_CARD],
+]);
+
+export function hasArticleSocialCard(slug) {
+  return ARTICLE_SOCIAL_CARDS.has(slug);
+}
+
 export function socialImage(type = "site", id) {
   const query = new URLSearchParams({ v: SOCIAL_IMAGE_VERSION, type });
   if (id !== undefined) query.set("id", String(id));
+  const articleCard = type === "article" ? ARTICLE_SOCIAL_CARDS.get(id) : undefined;
   return {
     url: canonicalUrl(`/api/og?${query}`),
     ...SOCIAL_IMAGE_SIZE,
     type: "image/png",
-    alt: type === "article" && id === AUDIT_GUIDE_SLUG
-      ? "RecoScope — AI visibility audit for ecommerce brands"
+    alt: articleCard
+      ? `RecoScope — ${articleCard.title.replace("\n", " ")}`
       : "RecoScope — brand mentions and recorded AI rankings",
   };
 }
 
 export function articleSocialImage(slug) {
-  return slug === AUDIT_GUIDE_SLUG ? socialImage("article", slug) : socialImage();
+  return hasArticleSocialCard(slug) ? socialImage("article", slug) : socialImage();
 }
 
 // Call only with the existing published/public run query. Never render arbitrary
 // query-string copy, or let a private video registry entry become a public card.
 export function publicSocialCard(type, id, publicRuns, videos) {
   if (type === "site") return DEFAULT_SOCIAL_CARD;
-  if (type === "article") return id === AUDIT_GUIDE_SLUG ? AUDIT_GUIDE_CARD : null;
+  if (type === "article") return ARTICLE_SOCIAL_CARDS.get(id) ?? null;
   if (!["benchmark", "video"].includes(type)) return null;
   const video = type === "video" ? videos.find((item) => item.id === id) : null;
   const run = publicRuns.find((item) => Number(item.id) === Number(video?.runId ?? id));
