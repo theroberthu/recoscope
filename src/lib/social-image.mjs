@@ -31,9 +31,27 @@ const AI_SEARCH_OPTIMIZATION_CARD = {
   video: false,
 };
 
+const FLEXISPOT_UPLIFT_CARD = {
+  kicker: "Standing desk benchmark · December 2026",
+  title: "FlexiSpot vs. UPLIFT",
+  subtitle: "24/24 FlexiSpot mentions. 8/8 UPLIFT first places.",
+  context: "Two snapshots · Four AI assistants",
+  video: false,
+};
+
+const BRANCH_SPOTLIGHT_CARD = {
+  kicker: "Challenger Brand Spotlight · December 2026",
+  title: "Branch Furniture",
+  subtitle: "8/8 under-$400 chair answers. Desk mentions rose from 4/12 to 8/12.",
+  context: "Office chairs · Standing desks",
+  video: false,
+};
+
 const ARTICLE_SOCIAL_CARDS = new Map([
   [AUDIT_GUIDE_SLUG, AUDIT_GUIDE_CARD],
   [AI_SEARCH_OPTIMIZATION_SLUG, AI_SEARCH_OPTIMIZATION_CARD],
+  ["branch-furniture-ai-recommendations", BRANCH_SPOTLIGHT_CARD],
+  ["flexispot-vs-uplift-ai-recommendations", FLEXISPOT_UPLIFT_CARD],
 ]);
 
 export function hasArticleSocialCard(slug) {
