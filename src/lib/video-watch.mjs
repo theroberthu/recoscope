@@ -5,6 +5,8 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
+  // First verified public media deployment of the new explainer.
+  "space-heaters-2026-12-c-model-noise-claims": ["2026-12-21T16:49:07.571Z", 29.5],
   // First verified public deployment of the reviewed media.
   "humidifiers-2026-12-c-runtime-claims": ["2026-12-20T16:46:53.634Z", 30.267],
   // First verified public deployment of the reviewed media.

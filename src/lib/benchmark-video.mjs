@@ -3257,7 +3257,46 @@ export const humidifiersDecemberCExplainer = {
   "approvedSha256": "90bfc1a8c2fa0158ae699120cb8a240fb66c9b6a74179bef29290fcadd6c0ee5"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer];
+export const spaceHeatersDecemberCExplainer = {
+  "id": "space-heaters-2026-12-c-model-noise-claims",
+  "approved": true,
+  "category": "space-heaters",
+  "runId": 240,
+  "period": "2026-12-C",
+  "collected": "2026-12-21",
+  "collectedLabel": "December 21, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Every space heater answer. One first place for Dreo.",
+  "duration": "30-second brief",
+  "src": "/tracker-media/space-heaters/2026-12-c/space-heaters-explainer.mp4",
+  "poster": "/tracker-media/space-heaters/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/space-heaters/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "Dreo appeared in all 12 answers, including all four under-$100 answers. Three explicit comparative brand rankings placed Vornado (ChatGPT), De’Longhi (Gemini), and Dreo (Perplexity) first. Claude gave a mixed model/brand ranking led by Vornado VH200/VH240, so it is unranked at brand level.",
+    "ChatGPT quoted 34 dB for Dreo Atom 416 and as low as 25 dB for the Whole-Room Heater 725 in its budget answer. The numbers describe captured claims with no established common measurement conditions. The manufacturer’s reference imagery shows the named models.",
+    "For brand and catalog teams, associate the exact model, heat setting and measurement distance with noise claims on product and retailer pages. The benchmark does not establish measured noise, current checkout prices or product safety."
+  ],
+  "transcript": [
+    {
+      "text": "Dreo appeared in every AI space heater answer, yet only one of three ranked it first."
+    },
+    {
+      "text": "In our December 21 benchmark, Vornado, De’Longhi and Dreo each led one explicit brand ranking."
+    },
+    {
+      "text": "In the budget answers, ChatGPT quoted 34 decibels for the Dreo Atom 416 and as low as 25 for the 725. These claims are unverified."
+    },
+    {
+      "text": "Brand teams, show the exact model, heat setting and measurement distance beside the noise rating."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "2402debb126e99f0c5f389419960a368f3b473e22e5e34cd60b484abc2cf7e96"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
