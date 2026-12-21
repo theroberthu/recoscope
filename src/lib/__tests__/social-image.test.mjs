@@ -40,6 +40,28 @@ test("the ecommerce optimization article has its own dedicated share image", () 
   assert.equal(publicSocialCard("article", "__proto__", [], []), null);
 });
 
+test("the FlexiSpot vs UPLIFT comparison has a dedicated share card", () => {
+  const slug = "flexispot-vs-uplift-ai-recommendations";
+  const image = articleSocialImage(slug);
+  assert.equal(new URL(image.url).searchParams.get("id"), slug);
+  assert.equal(new URL(image.url).searchParams.get("type"), "article");
+  assert.match(image.alt, /FlexiSpot vs. UPLIFT/);
+  assert.equal(hasArticleSocialCard(slug), true);
+  assert.equal(publicSocialCard("article", slug, [], []).subtitle,
+    "24/24 FlexiSpot mentions. 8/8 UPLIFT first places.");
+});
+
+test("the Branch spotlight uses its own article share card", () => {
+  const slug = "branch-furniture-ai-recommendations";
+  const image = articleSocialImage(slug);
+  assert.equal(new URL(image.url).searchParams.get("id"), slug);
+  assert.equal(new URL(image.url).searchParams.get("type"), "article");
+  assert.match(image.alt, /Branch Furniture/);
+  assert.equal(hasArticleSocialCard(slug), true);
+  assert.equal(publicSocialCard("article", slug, [], []).subtitle,
+    "8/8 under-$400 chair answers. Desk mentions rose from 4/12 to 8/12.");
+});
+
 test("unpublished or mismatched evidence cannot produce a video share card", () => {
   assert.equal(publicSocialCard("site", null, [], []), DEFAULT_SOCIAL_CARD);
   assert.equal(publicSocialCard("video", video.id, [], benchmarkExplainers), null);
