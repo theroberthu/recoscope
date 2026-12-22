@@ -3312,7 +3312,7 @@ export const dogFoodDecemberCExplainer = {
   "captions": "/tracker-media/dog-food/2026-12-c/explainer.en.vtt",
   "summary": [
     "Purina Pro Plan appeared in 11 of 12 answers and led all three explicit brand rankings. Perplexity summarized existing rankings including RecoScope and supplied no independent comparative order.",
-    "ChatGPT's comparison listed Purina Pro Plan Large Breed Chicken & Rice, 47 lb, at $99.98 ($2.13/lb). In the under-$70 answer it chose Purina ONE Chicken & Rice, 40 lb, at $59.99 ($1.50/lb). These are captured prices and different formulas and bag sizes; checkout prices were not verified. Three budget answers named Pro Plan, with Claude and Gemini describing options conditional on promotions or bag size.",
+    "ChatGPT's comparison listed Purina Pro Plan Large Breed Chicken and Rice, 47 lb, at $99.98 ($2.13/lb). In the under-$70 answer it chose Purina ONE Chicken and Rice, 40 lb, at $59.99 ($1.50/lb). These are captured prices and different formulas and bag sizes; checkout prices were not verified. Three budget answers named Pro Plan, with Claude and Gemini describing options conditional on promotions or bag size.",
     "Brand and catalog teams can repeat the same question with a price cap, then compare the exact formula, pack weight, unit price and discount terms across retailer and product detail pages. Captured answers do not establish nutritional suitability or product quality."
   ],
   "transcript": [
