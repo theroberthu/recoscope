@@ -28,8 +28,8 @@ export default async function BlogIndexPage() {
         publication has its own date, scope, and collection limitations.
       </p>
       {snapshot && (
-        <div className="max-w-3xl my-10">
-          <SnapshotPreview snapshot={snapshot} />
+        <div className="my-8">
+          <SnapshotPreview snapshot={snapshot} wide />
         </div>
       )}
       <h2 className="section-title">Research archive</h2>
