@@ -3296,7 +3296,46 @@ export const spaceHeatersDecemberCExplainer = {
   "approvedSha256": "2402debb126e99f0c5f389419960a368f3b473e22e5e34cd60b484abc2cf7e96"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer];
+export const dogFoodDecemberCExplainer = {
+  "id": "dog-food-2026-12-c-price-cap-switch",
+  "approved": true,
+  "category": "dog-food",
+  "runId": 241,
+  "period": "2026-12-C",
+  "collected": "2026-12-22",
+  "collectedLabel": "December 22, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Three first places. Then a $70 switch.",
+  "duration": "29-second brief",
+  "src": "/tracker-media/dog-food/2026-12-c/dog-food-explainer.mp4",
+  "poster": "/tracker-media/dog-food/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/dog-food/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "Purina Pro Plan appeared in 11 of 12 answers and led all three explicit brand rankings. Perplexity summarized existing rankings including RecoScope and supplied no independent comparative order.",
+    "ChatGPT's comparison listed Purina Pro Plan Large Breed Chicken & Rice, 47 lb, at $99.98 ($2.13/lb). In the under-$70 answer it chose Purina ONE Chicken & Rice, 40 lb, at $59.99 ($1.50/lb). These are captured prices and different formulas and bag sizes; checkout prices were not verified. Three budget answers named Pro Plan, with Claude and Gemini describing options conditional on promotions or bag size.",
+    "Brand and catalog teams can repeat the same question with a price cap, then compare the exact formula, pack weight, unit price and discount terms across retailer and product detail pages. Captured answers do not establish nutritional suitability or product quality."
+  ],
+  "transcript": [
+    {
+      "text": "Purina Pro Plan led all three ranked AI dog food comparisons. But a $70 cap changed ChatGPT's pick."
+    },
+    {
+      "text": "On December 22, it listed Pro Plan's 47-pound bag at $99.98. Under the cap, it chose Purina ONE's 40-pound chicken and rice bag at $59.99."
+    },
+    {
+      "text": "These prices are unverified."
+    },
+    {
+      "text": "Brand teams, check the exact formula, bag weight, price per pound and discount terms across your listings."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "bc30d78add164bacc31b28eab7f46c7fb834a95679af8199726eb595f74ddd53"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer, dogFoodDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
