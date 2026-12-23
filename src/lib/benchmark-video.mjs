@@ -3335,7 +3335,43 @@ export const dogFoodDecemberCExplainer = {
   "approvedSha256": "bc30d78add164bacc31b28eab7f46c7fb834a95679af8199726eb595f74ddd53"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer, dogFoodDecemberCExplainer];
+export const officeChairsDecemberCExplainer = {
+  "id": "office-chairs-2026-12-c-budget-pick-switch",
+  "approved": true,
+  "category": "office-chairs",
+  "runId": 242,
+  "period": "2026-12-C",
+  "collected": "2026-12-23",
+  "collectedLabel": "December 23, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "ChatGPT changed its under-$400 office chair pick.",
+  "duration": "30-second brief",
+  "src": "/tracker-media/office-chairs/2026-12-c/office-chairs-explainer.mp4",
+  "poster": "/tracker-media/office-chairs/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/office-chairs/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "Steelcase appeared in 11/12 usable answers, Branch in 10/12, SIHOO in 9/12 and Herman Miller in 8/12. Steelcase ranked first in three of four explicit comparative answers, down from four on December 14. Claude ranked Herman Miller Embody first at model level.",
+    "In the same under-$400 prompt, ChatGPT picked the Branch Ergonomic Chair first on December 14. On December 23 it ranked SIHOO M57 first at $239.99 and Branch second at $369. Those December 23 prices matched manufacturer listings checked that day. Checkout totals and availability were not verified. These ranks are from the budget prompt, separate from the comparative brand rankings.",
+    "Commerce teams can track the budget question and compare exact model names and current prices across product pages. Manufacturer photos illustrate the named models. Captured answers describe AI visibility and rankings and do not establish product quality."
+  ],
+  "transcript": [
+    {
+      "text": "ChatGPT changed its budget office chair pick from Branch to SIHOO."
+    },
+    {
+      "text": "On December 14, the Branch Ergonomic Chair came first. Nine days later, the SIHOO M57 took the top spot at about $240. Branch came second, at $369. Both prices matched the brands’ listings that day."
+    },
+    {
+      "text": "Brand teams, check the exact model and current price on your product pages."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "665bcb9276adaa1df28b27173d23f6853ce58671bddd1130b45620c9a4bf4b4a"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer, dogFoodDecemberCExplainer, officeChairsDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
