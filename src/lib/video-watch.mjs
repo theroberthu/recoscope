@@ -6,6 +6,8 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
   // First verified public deployment of the reviewed media.
+  "office-chairs-2026-12-c-budget-pick-switch": ["2026-12-23T14:45:55.710Z", 30.134],
+  // First verified public deployment of the reviewed media.
   "dog-food-2026-12-c-price-cap-switch": ["2026-12-22T14:36:36.840Z", 29.3],
   // First verified public media deployment of the new explainer.
   "space-heaters-2026-12-c-model-noise-claims": ["2026-12-21T16:49:07.571Z", 29.5],
