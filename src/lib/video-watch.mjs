@@ -5,6 +5,7 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
+  "robot-vacuums-2026-12-c-same-budget-different-pick": ["2026-12-24T16:04:22.762Z", 30.2],
   // First verified public deployment of the reviewed media.
   "running-shoes-2026-12-c-ghost-generations": ["2026-12-23T22:18:43.148Z", 15.1],
   "office-chairs-2026-12-c-budget-pick-switch": ["2026-12-23T14:45:55.710Z", 30.134],
