@@ -3464,7 +3464,43 @@ export const robotVacuumsDecemberCExplainer = {
   ]
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer, dogFoodDecemberCExplainer, officeChairsDecemberCExplainer, runningShoesDecemberCExplainer, robotVacuumsDecemberCExplainer];
+export const electricShaversDecemberCExplainer = {
+  "id": "electric-shavers-2026-12-c-who-took-second",
+  "approved": true,
+  "category": "electric-shavers",
+  "runId": 245,
+  "period": "2026-12-C",
+  "collected": "2026-12-25",
+  "collectedLabel": "December 25, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Braun held first. Who moved into second for electric shavers?",
+  "duration": "28-second brief",
+  "src": "/tracker-media/electric-shavers/2026-12-c/electric-shavers-explainer.mp4",
+  "poster": "/tracker-media/electric-shavers/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/electric-shavers/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "ChatGPT and Gemini ranked Braun, Philips Norelco and Panasonic in that order on December 16. Nine days later both moved Panasonic into second place. Panasonic was mentioned in 11 of 12 answers on each date.",
+    "On December 25 Claude put Philips Norelco first. Perplexity mixed brands with models and listed Braun twice. We counted its mentions and excluded its list from brand ranks. Braun appeared in all 12 answers and led two of three brand rankings. Gemini changed mode between dates.",
+    "Under $150, ChatGPT highlighted Braun Series 6 for balance. Perplexity favored the Panasonic Arc5 ES-LV65-S if within budget. The image is from Panasonic. Check model suffix, bundle and current price across listings. These are captured answers. We did not test products or verify prices."
+  ],
+  "transcript": [
+    {
+      "text": "What did AI rank first for electric shavers? Here’s ChatGPT’s actual answer. It ranked Braun first, Philips Norelco second, and Panasonic third. [December 16. On December 25, ChatGPT and Gemini both moved Panasonic to second and Philips Norelco to third.]"
+    },
+    {
+      "text": "Under $150, the answers split. [ChatGPT chose Braun Series 6 for overall balance. Perplexity favored Panasonic Arc5 ES-LV65-S if available within budget. Prices unverified.]"
+    },
+    {
+      "text": "If you sell electric shavers, compare the product page with the retailer feed. Do both show the same model number, what comes in the box, and the current price?"
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "9f8e060d910bcb1a590747c30a025904ceac2d232fd8047893044ba6bc3d39c4"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer, dogFoodDecemberCExplainer, officeChairsDecemberCExplainer, runningShoesDecemberCExplainer, robotVacuumsDecemberCExplainer, electricShaversDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
