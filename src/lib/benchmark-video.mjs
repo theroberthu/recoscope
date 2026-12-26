@@ -3500,7 +3500,43 @@ export const electricShaversDecemberCExplainer = {
   "approvedSha256": "9f8e060d910bcb1a590747c30a025904ceac2d232fd8047893044ba6bc3d39c4"
 };
 
-export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer, dogFoodDecemberCExplainer, officeChairsDecemberCExplainer, runningShoesDecemberCExplainer, robotVacuumsDecemberCExplainer, electricShaversDecemberCExplainer];
+export const wirelessEarbudsDecemberCExplainer = {
+  "id": "wireless-earbuds-2026-12-c-same-reach-different-models",
+  "approved": true,
+  "category": "wireless-earbuds",
+  "runId": 246,
+  "period": "2026-12-C",
+  "collected": "2026-12-26",
+  "collectedLabel": "December 26, 2026",
+  "context": "12 usable answers · Four AI assistants · Three prompt types",
+  "title": "Sony or Soundcore? One earbud model appeared in all four budget answers.",
+  "duration": "24-second brief",
+  "src": "/tracker-media/wireless-earbuds/2026-12-c/wireless-earbuds-explainer.mp4",
+  "poster": "/tracker-media/wireless-earbuds/2026-12-c/explainer-poster.png",
+  "captions": "/tracker-media/wireless-earbuds/2026-12-c/explainer.en.vtt",
+  "summary": [
+    "We repeated the U.S. commuter and gym questions on December 26. Across all 12 answers, Sony and Soundcore each had nine mentions, just as they did on December 17. Apple led both dates with ten.",
+    "The under-$150 answers told a different story. Sony WF-C710N went from two of four to four of four. ChatGPT mentioned the Sony in commute advice after its five main picks. Soundcore appeared in all four budget answers, but three named the Liberty 5. Perplexity mentioned the Liberty 4 NC and X10 instead.",
+    "For ecommerce teams, check the exact model, phone compatibility, workout fit and listed price in retailer feeds. Counts reflect AI answers. Prices and performance were not independently verified. Four assistants answered three prompts each. Gemini changed modes between dates. Product images from Sony and Soundcore."
+  ],
+  "transcript": [
+    {
+      "text": "Ask for earbuds under $150, and Soundcore shows up in all four answers. [On screen, Sony also appears in all four. Its WF-C710N went from two of four on December 17 to four of four on December 26. ChatGPT mentioned it after the five main choices.]"
+    },
+    {
+      "text": "That shows where it was mentioned. Check the actual price before treating the suggestion as a qualifying offer. [Soundcore Liberty 5 appeared in three of four. Perplexity named Liberty 4 NC and X10 instead.]"
+    },
+    {
+      "text": "If you sell earbuds, check that your product page and retail listings agree on the exact model, phone compatibility, and workout fit."
+    },
+    {
+      "text": "Explore benchmark at getrecoscope.com."
+    }
+  ],
+  "approvedSha256": "6634ca7f010628722053ad1e9e25caf9215929058fbf8bf029561dfaf4bbd768"
+};
+
+export const benchmarkExplainers = [proteinExplainer, standingDesksExplainer, skincareExplainer, airPurifiersExplainer, sunscreenExplainer, espressoMachinesExplainer, dogFoodExplainer, officeChairsExplainer, runningShoesExplainer, robotVacuumsExplainer, wirelessEarbudsExplainer, proteinNovemberExplainer, standingNovemberExplainer, skincareNovemberExplainer, airPurifiersNovemberExplainer, humidifiersExplainer, dogFoodNovemberBExplainer, officeChairsNovemberBExplainer, spaceHeatersExplainer, runningShoesNovemberBExplainer, robotVacuumsNovemberBExplainer, wirelessEarbudsNovemberBExplainer, proteinNovemberBExplainer, standingNovemberBExplainer, skincareNovemberBExplainer, airPurifiersNovemberBExplainer, humidifiersNovemberBExplainer, dogFoodNovemberCExplainer, officeChairsNovemberCExplainer, runningShoesNovemberCExplainer, robotVacuumsNovemberCExplainer, electricShaversNovemberAExplainer, wirelessEarbudsNovemberCExplainer, proteinPowderNovemberCExplainer, standingDesksNovemberCExplainer, skincareNovemberCExplainer, airPurifiersNovemberCExplainer, humidifiersNovemberCExplainer, spaceHeatersNovemberBExplainer, dogFoodNovemberDExplainer, officeChairsNovemberDExplainer, runningShoesNovemberDExplainer, robotVacuumsNovemberDExplainer, electricShaversNovemberBExplainer, wirelessEarbudsNovemberDExplainer, proteinPowderNovemberDExplainer, standingDesksDecemberAExplainer, skincareDecemberAExplainer, airPurifiersDecemberAExplainer, humidifiersDecemberAExplainer, spaceHeatersDecemberAExplainer, dogFoodDecemberAExplainer, officeChairsDecemberAExplainer, runningShoesDecemberAExplainer, robotVacuumsDecemberAExplainer, electricShaversDecemberAExplainer, wirelessEarbudsDecemberAExplainer, proteinPowderDecemberAExplainer, standingDesksDecemberBExplainer, skincareDecemberBExplainer, airPurifiersDecemberBExplainer, humidifiersDecemberBExplainer, spaceHeatersDecemberBExplainer, dogFoodDecemberBExplainer, officeChairsDecemberBExplainer, runningShoesDecemberBExplainer, robotVacuumsDecemberBExplainer, electricShaversDecemberBExplainer, wirelessEarbudsDecemberBExplainer, proteinPowderDecemberBExplainer, standingDesksDecemberCExplainer, skincareDecemberCExplainer, airPurifiersDecemberCExplainer, humidifiersDecemberCExplainer, spaceHeatersDecemberCExplainer, dogFoodDecemberCExplainer, officeChairsDecemberCExplainer, runningShoesDecemberCExplainer, robotVacuumsDecemberCExplainer, electricShaversDecemberCExplainer, wirelessEarbudsDecemberCExplainer];
 
 export function snapshotVideo(category, run, video = benchmarkExplainers.find(
   (candidate) => candidate.category === category && candidate.runId === Number(run.id),
