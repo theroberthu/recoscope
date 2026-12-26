@@ -5,6 +5,7 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
+  "wireless-earbuds-2026-12-c-same-reach-different-models": ["2026-12-26T15:44:50.600Z", 23.9],
   "electric-shavers-2026-12-c-who-took-second": ["2026-12-25T16:42:19.355Z", 27.6],
   "robot-vacuums-2026-12-c-same-budget-different-pick": ["2026-12-24T16:04:22.762Z", 30.2],
   // First verified public deployment of the reviewed media.
