@@ -265,6 +265,20 @@ body:has(.research-home) footer { background: #e8e1d6; }
 .home-poll .category-poll-dialog .category-poll { padding-top: 0; }
 .home-poll .category-poll-option { font-size: 15px; }
 
+@media (min-width: 821px) {
+  .home-intro, .home-audit { margin-inline: auto; }
+  .home-intro {
+    max-width: 960px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: clamp(28px, 4vw, 48px);
+    align-items: start;
+  }
+  .home-intro-heading { display: block; margin-bottom: 0; }
+  .home-intro-heading h2 { margin-bottom: 16px; }
+  .home-intro-play { inset-inline-start: 5%; inset-block: auto 14px; transform: none; }
+  .home-audit { max-width: 800px; }
+}
 @media (min-width: 1120px) {
   .home-article-link { flex-direction: row; align-items: flex-start; }
   .home-article-image { flex: 0 0 98px; height: 106px; }
