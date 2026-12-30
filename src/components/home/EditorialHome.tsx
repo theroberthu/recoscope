@@ -186,9 +186,6 @@ export function EditorialHome({ categories, snapshot, posts, videos, today }: Pr
           </section>
         </div>
 
-        <ResearchShelf posts={posts} />
-        <BriefShelf videos={videos} />
-
         <section className="home-research" id="categories" data-journey-section="categories" aria-labelledby="home-research-title">
           <div className="home-research-heading">
             <h2 id="home-research-title">Explore your industry</h2>
@@ -218,6 +215,9 @@ export function EditorialHome({ categories, snapshot, posts, videos, today }: Pr
             <CategoryPoll />
           </div>
         </section>
+
+        <ResearchShelf posts={posts} />
+        <BriefShelf videos={videos} />
 
         <section className="home-intro" id="how-it-works" data-journey-section="process" aria-labelledby="home-intro-title">
           <div className="home-intro-heading">
