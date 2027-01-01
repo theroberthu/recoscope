@@ -3661,7 +3661,7 @@ export const humidifiersDecemberDExplainer = {
   "summary": [
     "In 12 answers for a quiet, easy-to-clean humidifier for a 300-square-foot US bedroom, Dreo and Levoit each appeared 11 times. Gemini and Perplexity ranked Levoit first in the two explicit brand rankings. ChatGPT and Claude ranked individual products.",
     "Two of the four under-$100 answers named the four-liter Dreo HM311. ChatGPT quoted up to 32 hours. Perplexity quoted up to 40 and recommended it for fewer refills. Gemini named the HM311S, a separate model.",
-    "Dreo advertises up to 32 hours for the HM311. We did not test runtime or confirm a shared mist setting. Brand teams can compare the model, output setting and runtime claim across their own pages, product feeds and retailer listings."
+    "Clarification (January 1, 2027): Dreo’s US HM311 page lists up to 32 hours without naming a generation. A Best Buy listing for the HM311 (2nd Gen) lists up to 40 hours. Neither answer specified a generation. We didn’t test runtime or confirm matching mist settings. Check the exact generation and setting before comparing claims across your store and retailer listings."
   ],
   "transcript": [
     {
