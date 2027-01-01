@@ -5,6 +5,7 @@ export const WATCH_PAGES_UPDATED_AT = "2026-12-01";
 
 // First successful public deployments; collection dates are separate evidence.
 const releases = {
+  "office-chairs-2027-01-a-under-400": ["2027-01-01T22:32:29.430Z", 33.0],
   "dog-food-2027-01-a-under-70": ["2027-01-01T16:00:15.915Z", 33.067],
   "humidifiers-2026-12-d-dreo-hm311-runtime": ["2026-12-31T14:34:58.000Z", 29.933],
   "air-purifiers-2026-12-d-coway-mighty-vs-mighty2": ["2026-12-30T15:17:27.392Z", 31.07],
